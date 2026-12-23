@@ -9,7 +9,7 @@
 <meta property="og:title" content="One Best Doors — двери под ключ в Оренбурге">
 <meta property="og:description" content="Доставка по Оренбургу и установка за 1 день. Каталог входных и межкомнатных дверей. Заказ — через Авито.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%231F1D1A'/%3E%3Crect x='17' y='12' width='14' height='25' fill='%23A4713F'/%3E%3Ccircle cx='27' cy='26' r='1.6' fill='%23F5F0E8'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 66'%3E%3Cellipse cx='60' cy='33' rx='56.5' ry='29.5' fill='%231F1D1A'/%3E%3Cellipse cx='37.7' cy='33' rx='17.5' ry='18' fill='%23F4EBDD'/%3E%3Cellipse cx='37.7' cy='33' rx='9.4' ry='13.6' fill='%231F1D1A'/%3E%3Cpath fill='%23F4EBDD' d='M56.7 15H77.7C89.2 15 96.7 19.2 96.7 24.8C96.7 29.2 92.8 31.9 85.8 32.6C94.8 33.4 99.8 36.8 99.8 41.8C99.8 47.4 92 51 79.7 51H56.7V47.3C59.4 47.3 60.1 46.6 60.1 43.2V22.8C60.1 19.4 59.4 18.7 56.7 18.7Z'/%3E%3Cpath fill='%231F1D1A' d='M68.2 19.4H77.2C84.6 19.4 88.4 21.9 88.4 25.6C88.4 29.3 84.6 31.6 77.2 31.6H68.2ZM68.2 37.4H79.4C86.8 37.4 91.2 39.5 91.2 42.8C91.2 45.9 86.8 47.2 79.4 47.2H68.2Z'/%3E%3Crect x='8.2' y='29.4' width='100' height='7.6' fill='%231F1D1A'/%3E%3C/svg%3E">
 <style>
 /* ============ 01. База и переменные ============ */
 *,*::before,*::after{box-sizing:border-box}
@@ -75,7 +75,7 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 .site-header{position:sticky;top:0;z-index:50;background:rgba(247,242,235,.86);-webkit-backdrop-filter:blur(18px) saturate(1.25);backdrop-filter:blur(18px) saturate(1.25);border-bottom:1px solid rgba(31,29,26,.075)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px}
 .brand{display:inline-flex;align-items:center;gap:12px;min-width:0;text-decoration:none;color:var(--ink)}
-.brand-mark{width:40px;height:40px;flex:none;display:block;filter:drop-shadow(0 8px 12px rgba(31,29,26,.16))}
+.brand-mark{width:88px;height:48px;flex:none;display:block;filter:drop-shadow(0 10px 16px rgba(31,29,26,.2))}
 .brand-text{display:flex;flex-direction:column;gap:4px;min-width:0}
 .brand-name{font-family:var(--sans);font-weight:700;font-size:15px;line-height:1;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
 .brand-loc{display:flex;align-items:center;gap:6px;font-size:9.5px;line-height:1;letter-spacing:.22em;text-transform:uppercase;font-weight:650;color:var(--bronze-ink);white-space:nowrap}
@@ -400,9 +400,9 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
   .container{width:calc(100% - 32px)}
   .site-header{background:rgba(247,242,235,.92)}
   .header-inner{min-height:64px;gap:10px}
-  .brand{gap:10px}
-  .brand-mark{width:34px;height:34px}
-  .brand-name{font-size:clamp(11.5px,3.2vw,14px);letter-spacing:.07em}
+  .brand{gap:9px}
+  .brand-mark{width:58px;height:32px}
+  .brand-name{font-size:clamp(11px,3vw,13px);letter-spacing:.06em}
   .brand-loc{font-size:9px;letter-spacing:.19em}
   .btn-header{padding:11px 13px;font-size:12px;min-height:42px;gap:7px}
   .btn-header .av-mark{width:17px;height:17px;grid-template-columns:repeat(2,2.4px);grid-auto-rows:2.4px;gap:1.6px}
@@ -489,7 +489,8 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
   .catalog-meta{font-size:12px}
 }
 @media (max-width:420px){
-  .brand-name{letter-spacing:.05em}
+  .brand{gap:8px}
+  .brand-name{letter-spacing:.04em}
   .hero-actions .btn{min-width:0;flex:1 1 100%}
   .hero-avito-link{padding-top:4px}
   .photo-drop{padding:10px;gap:11px}
@@ -511,9 +512,10 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
   .mb-link{min-width:58px;padding-left:5px;padding-right:5px}
 }
 @media (max-width:380px){
-  .brand{gap:8px}
-  .brand-mark{width:30px;height:30px}
-  .brand-name{font-size:11px;letter-spacing:.035em}
+  .header-inner{gap:6px}
+  .brand{gap:6px}
+  .brand-mark{width:50px;height:27.5px}
+  .brand-name{font-size:11px;letter-spacing:.03em}
   .brand-loc{font-size:8.5px;letter-spacing:.15em}
   .btn-header{padding:10px 9px;font-size:11px;gap:6px}
   .btn-header .av-mark{display:none}
@@ -521,6 +523,9 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
   .mb-av-short{display:inline}
   .mb-link{min-width:54px;font-size:9.5px}
   .mb-cta{font-size:12px;padding-left:10px;padding-right:10px}
+}
+@media (max-width:440px){
+  .btn-header .av-mark{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -534,12 +539,18 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="#start" aria-label="One Best Doors — на главную">
-      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
-        <rect x="1" y="1" width="46" height="46" rx="13" fill="#1F1D1A"/>
-        <path d="M14.5 37.5V13.2c0-1 .8-1.8 1.8-1.8h15.4c1 0 1.8.8 1.8 1.8v24.3" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M19 37.5V16h10v21.5z" fill="#A4713F"/>
-        <circle cx="26.4" cy="27" r="1.35" fill="#F3E3CE"/>
-        <path d="M14.5 37.5h19" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
+      <svg class="brand-mark" viewBox="0 0 120 66" aria-hidden="true">
+        <ellipse cx="60" cy="33" rx="56.5" ry="29.5" fill="#1F1D1A"/>
+        <g transform="translate(-1.8 0)">
+          <ellipse cx="39.5" cy="33" rx="17.5" ry="18" fill="#F4EBDD"/>
+          <ellipse cx="39.5" cy="33" rx="9.4" ry="13.6" fill="#1F1D1A"/>
+          <path fill="#F4EBDD" d="M58.5 15H79.5C91 15 98.5 19.2 98.5 24.8C98.5 29.2 94.6 31.9 87.6 32.6C96.6 33.4 101.6 36.8 101.6 41.8C101.6 47.4 93.8 51 81.5 51H58.5V47.3C61.2 47.3 61.9 46.6 61.9 43.2V22.8C61.9 19.4 61.2 18.7 58.5 18.7Z"/>
+          <path fill="#1F1D1A" d="M70 19.4H79C86.4 19.4 90.2 21.9 90.2 25.6C90.2 29.3 86.4 31.6 79 31.6H70Z"/>
+          <path fill="#1F1D1A" d="M70 37.4H81.2C88.6 37.4 93 39.5 93 42.8C93 45.9 88.6 47.2 81.2 47.2H70Z"/>
+          <rect x="10" y="29.4" width="100" height="7.6" fill="#1F1D1A"/>
+          <text x="60.3" y="35.3" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="6.3" letter-spacing=".68px" fill="#F4EBDD">ONE&amp;BEST DOORS</text>
+        </g>
+        <ellipse cx="60" cy="33" rx="56.5" ry="29.5" fill="none" stroke="#D9B58A" stroke-opacity=".5" stroke-width="1.2"/>
       </svg>
       <span class="brand-text">
         <span class="brand-name">One Best Doors</span>
@@ -687,12 +698,18 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
     <div class="footer-top">
       <div class="footer-brand">
         <a class="brand" href="#start" aria-label="One Best Doors — наверх">
-          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
-            <rect x="1" y="1" width="46" height="46" rx="13" fill="#1F1D1A"/>
-            <path d="M14.5 37.5V13.2c0-1 .8-1.8 1.8-1.8h15.4c1 0 1.8.8 1.8 1.8v24.3" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
-            <path d="M19 37.5V16h10v21.5z" fill="#A4713F"/>
-            <circle cx="26.4" cy="27" r="1.35" fill="#F3E3CE"/>
-            <path d="M14.5 37.5h19" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
+          <svg class="brand-mark" viewBox="0 0 120 66" aria-hidden="true">
+            <ellipse cx="60" cy="33" rx="56.5" ry="29.5" fill="#1F1D1A"/>
+            <g transform="translate(-1.8 0)">
+              <ellipse cx="39.5" cy="33" rx="17.5" ry="18" fill="#F4EBDD"/>
+              <ellipse cx="39.5" cy="33" rx="9.4" ry="13.6" fill="#1F1D1A"/>
+              <path fill="#F4EBDD" d="M58.5 15H79.5C91 15 98.5 19.2 98.5 24.8C98.5 29.2 94.6 31.9 87.6 32.6C96.6 33.4 101.6 36.8 101.6 41.8C101.6 47.4 93.8 51 81.5 51H58.5V47.3C61.2 47.3 61.9 46.6 61.9 43.2V22.8C61.9 19.4 61.2 18.7 58.5 18.7Z"/>
+              <path fill="#1F1D1A" d="M70 19.4H79C86.4 19.4 90.2 21.9 90.2 25.6C90.2 29.3 86.4 31.6 79 31.6H70Z"/>
+              <path fill="#1F1D1A" d="M70 37.4H81.2C88.6 37.4 93 39.5 93 42.8C93 45.9 88.6 47.2 81.2 47.2H70Z"/>
+              <rect x="10" y="29.4" width="100" height="7.6" fill="#1F1D1A"/>
+              <text x="60.3" y="35.3" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="6.3" letter-spacing=".68px" fill="#F4EBDD">ONE&amp;BEST DOORS</text>
+            </g>
+            <ellipse cx="60" cy="33" rx="56.5" ry="29.5" fill="none" stroke="#D9B58A" stroke-opacity=".5" stroke-width="1.2"/>
           </svg>
           <span class="brand-text"><span class="brand-name">One Best Doors</span><span class="brand-loc">Оренбург</span></span>
         </a>
