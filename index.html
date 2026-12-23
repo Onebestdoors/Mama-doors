@@ -1,0 +1,2537 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>One Best Doors — двери под ключ в Оренбурге | Доставка и установка</title>
+<meta name="description" content="One Best Doors в Оренбурге: входные и межкомнатные двери под ключ. Доставка по городу, установка за 1 день, оплата после проверки. Каталог моделей и связь через Авито.">
+<meta name="theme-color" content="#F5F0E8">
+<meta property="og:title" content="One Best Doors — двери под ключ в Оренбурге">
+<meta property="og:description" content="Доставка по Оренбургу и установка за 1 день. Каталог входных и межкомнатных дверей. Заказ — через Авито.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%231F1D1A'/%3E%3Crect x='17' y='12' width='14' height='25' fill='%23A4713F'/%3E%3Ccircle cx='27' cy='26' r='1.6' fill='%23F5F0E8'/%3E%3C/svg%3E">
+<style>
+/* ============ 01. База и переменные ============ */
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+:root{
+  --cream:#F5F0E8; --cream-deep:#EDE5D9; --paper:#FFFDF9;
+  --ink:#1F1D1A; --ink-2:#4C4640; --muted:#80776D;
+  --line:rgba(31,29,26,.13); --line-soft:rgba(31,29,26,.075);
+  --wood:#A4713F; --bronze:#9A7448; --bronze-ink:#775838; --bronze-light:#D9B58A;
+  --sage:#7C8A72; --ok:#3F6B4A; --danger:#B0432E;
+  --av-1:#0096EA; --av-2:#7C4FE0; --av-3:#EF4E6E;
+  --avito:linear-gradient(100deg,var(--av-1) 0%,var(--av-2) 52%,var(--av-3) 100%);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  --container:1200px; --radius:24px;
+  --shadow-card:0 22px 46px -30px rgba(60,44,28,.5);
+  --shadow-float:0 26px 60px -28px rgba(48,34,20,.5);
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:92px;scrollbar-gutter:stable}
+html.no-scroll,body.no-scroll{overflow:hidden !important}
+body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.55;color:var(--ink);background:var(--cream);overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body.has-sheet{padding-bottom:0}
+img,svg{max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+::selection{background:#E5D1B8;color:#231F1B}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;border-radius:8px}
+.visually-hidden{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:fixed;left:16px;top:-70px;z-index:500;background:var(--ink);color:#FFF8EE;padding:12px 16px;border-radius:12px;text-decoration:none;font-size:13px;transition:top .2s}
+.skip-link:focus{top:12px}
+.container{width:min(100% - 48px,var(--container));margin-inline:auto}
+.icon{display:inline-block;width:17px;height:17px;flex:none;vertical-align:middle}
+
+/* ============ 02. Типографика и кнопки ============ */
+.kicker{font-size:11.5px;line-height:1.4;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--bronze-ink)}
+.kicker--light{color:var(--bronze-light)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid transparent;border-radius:999px;padding:15px 22px;font-family:var(--sans);font-size:14px;font-weight:650;line-height:1.1;letter-spacing:.005em;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,background-color .3s,color .3s,border-color .3s,filter .3s;-webkit-tap-highlight-color:transparent}
+.btn .icon{width:18px;height:18px}
+.btn-lg{padding:17px 26px;font-size:14.5px;min-height:54px}
+.btn-sm{padding:11px 16px;font-size:13px;gap:7px;min-height:42px}
+.btn-block{width:100%}
+.btn-dark{background:var(--ink);color:#FFF8ED;border-color:var(--ink);box-shadow:0 16px 32px -18px rgba(31,29,26,.7)}
+.btn-dark:hover{background:#322E29;border-color:#322E29;transform:translateY(-2px);box-shadow:0 22px 40px -20px rgba(31,29,26,.72)}
+.btn-avito{background:var(--avito);background-size:130% 100%;color:#fff;box-shadow:0 16px 30px -16px rgba(124,79,224,.7)}
+.btn-avito:hover{background-position:100% 0;transform:translateY(-2px);box-shadow:0 22px 38px -18px rgba(124,79,224,.75);filter:saturate(1.06)}
+.btn-ghost{background:transparent;border-color:rgba(31,29,26,.18);color:var(--ink)}
+.btn-ghost:hover{background:#fff;border-color:var(--bronze);color:var(--ink)}
+.btn-soft{background:#F2E7D9;border-color:rgba(154,116,72,.22);color:var(--bronze-ink)}
+.btn-soft:hover{background:#EBDCC9;border-color:rgba(154,116,72,.42)}
+.btn.is-done{border-color:var(--ok);color:var(--ok);background:#F1F6EF}
+.av-mark{display:inline-grid;grid-template-columns:repeat(2,3px);grid-auto-rows:3px;gap:2px;place-content:center;width:21px;height:21px;border-radius:50%;background:#fff;flex:none;box-shadow:0 1px 2px rgba(30,20,10,.18)}
+.av-mark i{display:block;width:3px;height:3px;border-radius:50%}
+.av-mark i:nth-child(1){background:#00AAFF}
+.av-mark i:nth-child(2){background:#965EEB}
+.av-mark i:nth-child(3){background:#FF6163}
+.av-mark i:nth-child(4){background:#FFB43A}
+.av-mark--sm{width:19px;height:19px;grid-template-columns:repeat(2,2.6px);grid-auto-rows:2.6px;gap:1.8px}
+.av-mark--sm i{width:2.6px;height:2.6px}
+
+/* ============ 03. Шапка ============ */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(247,242,235,.86);-webkit-backdrop-filter:blur(18px) saturate(1.25);backdrop-filter:blur(18px) saturate(1.25);border-bottom:1px solid rgba(31,29,26,.075)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px}
+.brand{display:inline-flex;align-items:center;gap:12px;min-width:0;text-decoration:none;color:var(--ink)}
+.brand-mark{width:40px;height:40px;flex:none;display:block;filter:drop-shadow(0 8px 12px rgba(31,29,26,.16))}
+.brand-text{display:flex;flex-direction:column;gap:4px;min-width:0}
+.brand-name{font-family:var(--sans);font-weight:700;font-size:15px;line-height:1;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.brand-loc{display:flex;align-items:center;gap:6px;font-size:9.5px;line-height:1;letter-spacing:.22em;text-transform:uppercase;font-weight:650;color:var(--bronze-ink);white-space:nowrap}
+.brand-loc::before{content:"";width:14px;height:1px;background:currentColor;opacity:.7}
+.btn-header{padding:12px 17px;font-size:13px;min-height:44px;gap:8px}
+.btn-header .icon{width:16px;height:16px}
+
+/* ============ 04. Hero ============ */
+.hero{position:relative;padding:clamp(26px,4vw,54px) 0 clamp(22px,3vw,36px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(circle at 60% 40%,rgba(203,170,128,.34),rgba(203,170,128,0) 64%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:clamp(28px,4.5vw,68px);align-items:center}
+.hero-copy{min-width:0}
+.hero-kicker{display:flex;align-items:center;gap:10px}
+.hero-kicker::before{content:"";width:26px;height:1px;background:var(--bronze);opacity:.65;flex:none}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(37px,5vw,68px);line-height:1.0;letter-spacing:-.026em;margin:18px 0 0;color:var(--ink);text-wrap:balance}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--bronze-ink);white-space:nowrap}
+.hero-lead{max-width:530px;margin:22px 0 0;font-size:clamp(15.5px,1.35vw,18px);line-height:1.62;color:var(--ink-2)}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px}
+.hero-avito-link{display:inline-flex;align-items:center;gap:8px;padding:8px 2px;font-size:13.5px;font-weight:600;line-height:1.2;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(31,29,26,.2);transition:border-color .25s,color .25s}
+.hero-avito-link:hover{border-color:var(--bronze);color:var(--bronze-ink)}
+.hero-avito-link .icon{width:15px;height:15px;color:var(--bronze-ink)}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);list-style:none}
+.hero-points li{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.35;color:var(--ink-2)}
+.hero-points .icon{width:16px;height:16px;color:var(--bronze-ink)}
+.hero-visual{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:10/11;border-radius:32px;background:#E3D5C1;box-shadow:0 46px 84px -48px rgba(62,45,28,.65),inset 0 0 0 1px rgba(255,255,255,.35)}
+#heroArtMount{position:absolute;inset:0}
+#heroArtMount svg{display:block;width:100%;height:100%}
+.hero-float{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;background:rgba(255,253,249,.86);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.72);box-shadow:0 18px 38px -20px rgba(48,34,20,.55);color:var(--ink)}
+.hero-float--top{top:18px;right:18px;padding:9px 14px 9px 11px;border-radius:999px;font-size:12px;line-height:1.2;font-weight:650;letter-spacing:.005em}
+.hero-float--bottom{left:18px;bottom:18px;padding:12px 15px 12px 12px;border-radius:18px;gap:12px;max-width:calc(100% - 36px)}
+.hero-float-text{display:flex;flex-direction:column;gap:3px;min-width:0}
+.hero-float-text strong{font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.1;letter-spacing:-.01em}
+.hero-float-text span{font-size:11.5px;line-height:1.3;color:var(--muted)}
+.hero-float-icon{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#F0E4D3;color:var(--bronze-ink);flex:none}
+.hero-float-icon .icon{width:20px;height:20px}
+.hero-float-dot{width:8px;height:8px;border-radius:50%;background:#5E9C6E;box-shadow:0 0 0 4px rgba(94,156,110,.16);flex:none}
+
+/* ============ 05. Секции. Каталог ============ */
+.section{padding:clamp(38px,5vw,74px) 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px 48px;flex-wrap:wrap}
+.section-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,3.9vw,52px);line-height:1.03;letter-spacing:-.022em;margin:12px 0 0;text-wrap:balance;max-width:760px}
+.section-head h2 em{font-style:italic;color:var(--bronze-ink)}
+.section-note{max-width:330px;font-size:13.5px;line-height:1.62;color:var(--muted)}
+.catalog-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px 22px;flex-wrap:wrap;margin-top:clamp(24px,3vw,38px)}
+.filters{display:flex;align-items:center;gap:8px;overflow-x:auto;max-width:100%;padding:4px 2px 8px;margin:-4px -2px -4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.filters::-webkit-scrollbar{display:none}
+.filter{flex:none;display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(255,253,249,.55);color:var(--ink-2);font-size:13.5px;font-weight:600;line-height:1;white-space:nowrap;transition:background-color .25s,color .25s,border-color .25s,transform .25s;-webkit-tap-highlight-color:transparent}
+.filter:hover{background:#fff;border-color:rgba(154,116,72,.45);color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#FFF8EE}
+.filter-count{display:inline-grid;place-items:center;min-width:21px;height:21px;padding:0 5px;border-radius:999px;background:rgba(31,29,26,.075);color:inherit;font-size:10.5px;font-weight:700;line-height:1;opacity:.8}
+.filter[aria-pressed="true"] .filter-count{background:rgba(255,255,255,.16);opacity:.95}
+.search{position:relative;flex:0 1 340px;min-width:230px}
+.search > .icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
+.search input{width:100%;height:48px;padding:0 46px 0 44px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-size:14px;line-height:1.2;-webkit-appearance:none;appearance:none;transition:border-color .25s,box-shadow .25s}
+.search input::placeholder{color:#9B9084}
+.search input:focus{outline:none;border-color:var(--bronze);box-shadow:0 0 0 3px rgba(154,116,72,.15)}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.search-clear{position:absolute;right:7px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);opacity:0;pointer-events:none;transition:opacity .2s,background-color .2s,color .2s}
+.search-clear .icon{width:15px;height:15px}
+.search.has-value .search-clear{opacity:1;pointer-events:auto}
+.search-clear:hover{background:#F1E8DC;color:var(--ink)}
+.catalog-meta{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin:16px 2px 20px;color:var(--muted);font-size:12.5px;line-height:1.4}
+.results-count{color:var(--ink-2);font-weight:600}
+.catalog-hint{display:none}
+.door-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,292px),1fr));gap:24px}
+.door-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid var(--line-soft);border-radius:26px;background:var(--paper);box-shadow:0 2px 0 rgba(255,255,255,.6) inset;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .45s}
+.door-card:hover{transform:translateY(-6px);border-color:rgba(154,116,72,.3);box-shadow:var(--shadow-float)}
+.door-card:focus-visible{outline:2px solid var(--bronze);outline-offset:4px}
+.door-visual{position:relative;aspect-ratio:15/13;overflow:hidden;background:#E9DFD1}
+.door-visual .door-art,.door-visual img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.door-card:hover .door-visual .door-art,.door-card:hover .door-visual img{transform:scale(1.035)}
+.badges{position:absolute;z-index:2;top:14px;left:14px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 28px)}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border-radius:999px;font-size:10.5px;font-weight:700;line-height:1;letter-spacing:.01em;white-space:nowrap;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.badge .icon{width:11px;height:11px}
+.badge--stock{background:rgba(255,253,249,.9);color:#2F4A35;border:1px solid rgba(255,255,255,.65);box-shadow:0 6px 16px -10px rgba(30,40,30,.4)}
+.badge--stock::before{content:"";width:6px;height:6px;border-radius:50%;background:#5E9C6E;box-shadow:0 0 0 3px rgba(94,156,110,.16)}
+.badge--hit{background:rgba(31,29,26,.9);color:#F8EEE0;border:1px solid rgba(255,255,255,.1);box-shadow:0 6px 16px -10px rgba(0,0,0,.5)}
+.badge--hit .icon{color:#E2B686}
+.door-body{display:flex;flex-direction:column;flex:1;gap:9px;padding:19px 21px 21px;min-width:0}
+.door-cat{font-size:10.5px;line-height:1.2;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--bronze-ink)}
+.door-name{font-family:var(--serif);font-weight:500;font-size:clamp(23px,2vw,27px);line-height:1.08;letter-spacing:-.012em;color:var(--ink);text-wrap:balance}
+.door-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:1px;min-width:0}
+.door-chips span{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:7px 9px;border-radius:8px;background:#F3ECE2;color:var(--ink-2);font-size:11.5px;line-height:1;letter-spacing:.005em}
+.door-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line-soft)}
+.door-price{display:flex;align-items:baseline;gap:5px;min-width:0;font-family:var(--serif);color:var(--ink)}
+.price-value{font-weight:500;font-size:clamp(25px,2.2vw,30px);line-height:1;letter-spacing:-.012em;white-space:nowrap}
+.price-cur{font-size:18px;line-height:1;color:var(--bronze-ink)}
+.door-more{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);flex:none;transition:background-color .3s,color .3s,border-color .3s,transform .3s}
+.door-more .icon{width:18px;height:18px}
+.door-card:hover .door-more{background:var(--ink);border-color:var(--ink);color:#FFF7EC;transform:translateX(2px)}
+.empty-state{display:flex;flex-direction:column;align-items:center;gap:10px;padding:54px 22px;border:1px dashed var(--line);border-radius:26px;background:rgba(255,253,249,.5);text-align:center}
+.empty-state .empty-icon{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#F0E5D7;color:var(--bronze-ink);margin-bottom:4px}
+.empty-state .empty-icon .icon{width:26px;height:26px}
+.empty-state h3{font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.1;letter-spacing:-.015em}
+.empty-state p{max-width:380px;font-size:13.5px;line-height:1.6;color:var(--muted);margin-bottom:8px}
+
+/* ============ 06. Преимущества ============ */
+.advantages{padding:clamp(16px,2.4vw,28px) 0 clamp(26px,4vw,48px)}
+.adv-panel{position:relative;overflow:hidden;isolation:isolate;border-radius:34px;padding:clamp(28px,4.2vw,62px);color:#F5EFE6;background:linear-gradient(140deg,#26231F 0%,#1E1C19 58%,#2A231D 100%);box-shadow:0 40px 80px -48px rgba(31,25,18,.85)}
+.adv-panel::before{content:"";position:absolute;z-index:-1;right:-170px;top:-270px;width:540px;height:540px;background:radial-gradient(circle,rgba(196,154,106,.34),rgba(196,154,106,0) 66%);pointer-events:none}
+.adv-panel::after{content:"";position:absolute;z-index:-1;left:-160px;bottom:-260px;width:480px;height:480px;background:radial-gradient(circle,rgba(164,113,63,.26),rgba(164,113,63,0) 68%);pointer-events:none}
+.adv-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px 48px;flex-wrap:wrap}
+.adv-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,3.9vw,50px);line-height:1.03;letter-spacing:-.022em;margin:12px 0 0;color:#FCF6EC;text-wrap:balance}
+.adv-head h2 em{font-style:italic;color:#DDB98E}
+.adv-head > p:last-child{max-width:350px;font-size:14px;line-height:1.62;color:rgba(245,239,230,.67)}
+.adv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,3.6vw,50px);border-top:1px solid rgba(255,255,255,.15)}
+.adv-item{min-width:0;padding:26px clamp(16px,2vw,28px) 6px;border-left:1px solid rgba(255,255,255,.14)}
+.adv-item:first-child{padding-left:0;border-left:none}
+.adv-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.adv-num{font-size:11px;line-height:1;letter-spacing:.18em;font-weight:700;color:rgba(245,239,230,.44)}
+.adv-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid rgba(221,185,142,.4);background:rgba(221,185,142,.08);color:#E0BC91;flex:none}
+.adv-icon .icon{width:22px;height:22px}
+.adv-item h3{font-family:var(--serif);font-weight:500;font-size:clamp(21px,1.8vw,26px);line-height:1.12;letter-spacing:-.012em;margin:20px 0 10px;color:#FBF5EB;text-wrap:balance}
+.adv-item p{font-size:13.5px;line-height:1.64;color:rgba(245,239,230,.66)}
+
+/* ============ 07. CTA-блок ============ */
+.cta-section{padding:clamp(8px,1.6vw,20px) 0 clamp(42px,5.4vw,72px)}
+.cta-panel{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:26px 44px;flex-wrap:wrap;border:1px solid rgba(154,116,72,.26);border-radius:34px;padding:clamp(28px,4vw,56px);background:linear-gradient(115deg,#F3EADD 0%,#EBDECB 55%,#E1CCB3 100%)}
+.cta-panel::before{content:"";position:absolute;z-index:-1;right:34px;top:-100px;width:270px;height:440px;border:1.5px solid rgba(111,83,52,.17);border-radius:150px 150px 0 0;transform:rotate(9deg);pointer-events:none}
+.cta-panel::after{content:"";position:absolute;z-index:-1;left:-110px;bottom:-170px;width:360px;height:360px;background:radial-gradient(circle,rgba(255,249,240,.65),rgba(255,249,240,0) 68%);pointer-events:none}
+.cta-copy{max-width:600px;min-width:0}
+.cta-copy h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.4vw,46px);line-height:1.04;letter-spacing:-.022em;margin:10px 0 0;color:var(--ink);text-wrap:balance}
+.cta-copy p:last-child{margin:16px 0 0;font-size:14.5px;line-height:1.65;color:var(--ink-2);max-width:540px}
+.cta-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.cta-note{padding-left:6px;font-size:11.5px;line-height:1.4;color:rgba(31,29,26,.6)}
+
+/* ============ 08. Подвал и мобильная панель ============ */
+.site-footer{position:relative;padding:clamp(38px,4.6vw,62px) 0 22px;border-top:1px solid rgba(31,29,26,.08);background:#EFE7DC}
+.footer-top{display:grid;grid-template-columns:minmax(0,1.55fr) repeat(3,minmax(0,1fr));gap:30px 34px}
+.footer-brand{min-width:0}
+.footer-brand .brand{margin-bottom:15px}
+.footer-brand p{max-width:320px;margin-bottom:20px;font-size:13.5px;line-height:1.65;color:var(--muted)}
+.footer-col{min-width:0}
+.footer-col h3{margin-bottom:14px;font-family:var(--sans);font-size:10.5px;line-height:1.3;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--bronze-ink)}
+.footer-col a{display:block;width:-webkit-fit-content;width:fit-content;padding:4px 0;font-size:13.5px;line-height:1.4;color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
+.footer-col a:hover{color:var(--ink);border-color:var(--bronze)}
+.footer-col p{margin-bottom:10px;font-size:13px;line-height:1.6;color:var(--muted)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;margin-top:36px;padding-top:18px;border-top:1px solid rgba(31,29,26,.1);font-size:11.5px;line-height:1.5;color:var(--muted)}
+.admin-link{display:inline-flex;align-items:center;gap:6px;padding:5px 4px;border:0;border-radius:8px;background:transparent;color:rgba(31,29,26,.42);font-family:var(--sans);font-size:11.5px;line-height:1.2;transition:color .25s,opacity .25s,background-color .25s;opacity:.85}
+.admin-link .icon{width:13px;height:13px}
+.admin-link:hover{color:var(--ink-2);background:rgba(255,255,255,.45);opacity:1}
+.mobile-bar{display:none}
+
+/* ============ 09. Модальные окна. Общее ============ */
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
+.modal-backdrop{position:absolute;inset:0;background:rgba(24,21,18,.6);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+.modal--auth{z-index:130}
+.modal--door{z-index:110}
+.modal--admin{z-index:120}
+.modal:not([hidden]) .modal-backdrop{animation:fadeIn .24s ease both}
+.icon-close{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid rgba(31,29,26,.1);border-radius:50%;background:rgba(255,253,249,.94);color:var(--ink);flex:none;z-index:7;box-shadow:0 10px 24px -16px rgba(30,20,10,.5);transition:background-color .25s,color .25s,transform .25s}
+.icon-close:hover{background:var(--ink);color:#FFF7EC;transform:rotate(90deg)}
+.icon-close .icon{width:18px;height:18px}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes modalIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes sheetIn{from{transform:translateY(40px);opacity:.5}to{transform:translateY(0);opacity:1}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+
+/* ============ 10. Модальное окно двери ============ */
+#doorModalBody{position:relative;width:min(1060px,100%);max-height:100%;display:flex}
+#doorModalBody > .icon-close{position:absolute;top:16px;right:16px}
+.door-modal{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);width:100%;max-height:min(92vh,920px);overflow-x:hidden;overflow-y:auto;border-radius:28px;background:var(--paper);box-shadow:0 46px 110px -26px rgba(0,0,0,.62);animation:modalIn .36s cubic-bezier(.2,.8,.2,1) both}
+.modal--door:not([hidden]) #doorModalBody > .icon-close{animation:fadeIn .3s .1s ease both}
+.dm-visual{position:relative;min-height:568px;overflow:hidden;background:#EDE4D7}
+.dm-visual .door-art,.dm-visual img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.dm-badges{position:absolute;z-index:2;top:20px;left:20px;display:flex;flex-wrap:wrap;gap:6px;max-width:70%}
+.dm-cat{position:absolute;z-index:2;left:20px;bottom:20px;display:inline-flex;align-items:center;padding:9px 13px;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(255,253,249,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--ink-2);font-size:10.5px;font-weight:700;line-height:1;letter-spacing:.14em;text-transform:uppercase}
+.dm-info{display:flex;flex-direction:column;min-width:0;padding:34px 36px 28px}
+.dm-kicker{padding-right:44px}
+.dm-title{font-family:var(--serif);font-weight:500;font-size:clamp(33px,3.4vw,47px);line-height:1.02;letter-spacing:-.022em;margin:10px 0 0;color:var(--ink);text-wrap:balance}
+.dm-price{display:flex;align-items:baseline;gap:6px;margin-top:15px;font-family:var(--serif);color:var(--ink)}
+.dm-price .price-value{font-size:clamp(33px,3vw,40px)}
+.dm-price .price-cur{font-size:22px;color:var(--bronze-ink)}
+.dm-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;list-style:none;margin:21px 0 0;padding:0;border-top:1px solid var(--line-soft)}
+.dm-spec{display:flex;flex-direction:column;gap:3px;min-width:0;padding:11px 0;border-bottom:1px solid var(--line-soft)}
+.dm-spec span{font-size:10px;line-height:1.3;letter-spacing:.09em;text-transform:uppercase;font-weight:650;color:var(--muted)}
+.dm-spec strong{font-size:13px;line-height:1.38;font-weight:600;color:var(--ink)}
+.dm-note{display:flex;align-items:flex-start;gap:12px;margin-top:20px;padding:15px 16px;border:1px solid rgba(154,116,72,.19);border-radius:18px;background:#F5EDE2}
+.dm-note .av-mark{width:25px;height:25px;margin-top:1px;flex:none;box-shadow:0 0 0 1px rgba(154,116,72,.15)}
+.dm-note p{font-size:13px;line-height:1.6;color:var(--ink-2)}
+.dm-actions{display:flex;flex-direction:column;gap:9px;margin-top:18px}
+.dm-actions .btn{width:100%;white-space:normal;text-align:center;line-height:1.25}
+.dm-fine{margin-top:13px;font-size:11px;line-height:1.5;color:var(--muted)}
+
+/* ============ 11. Вход в панель управления ============ */
+.modal--auth{padding:20px}
+.auth-card{position:relative;width:min(432px,100%);max-height:92dvh;overflow:auto;padding:36px 32px 26px;border-radius:28px;background:var(--paper);box-shadow:0 46px 110px -26px rgba(0,0,0,.62);text-align:center;animation:modalIn .34s cubic-bezier(.2,.8,.2,1) both}
+.auth-card.shake{animation:shake .36s ease both}
+.auth-card > .icon-close{position:absolute;top:14px;right:14px}
+.auth-icon{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 16px;border:1px solid rgba(154,116,72,.2);border-radius:50%;background:#F1E7DA;color:var(--bronze-ink)}
+.auth-icon .icon{width:24px;height:24px}
+.auth-card h2{font-family:var(--serif);font-weight:500;font-size:33px;line-height:1.05;letter-spacing:-.022em;margin:8px 0}
+.auth-text{max-width:330px;margin:0 auto 20px;font-size:13.5px;line-height:1.62;color:var(--muted)}
+.auth-form{display:flex;flex-direction:column;gap:10px;text-align:left}
+.auth-form .field > span:first-child{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.auth-error{min-height:0}
+.auth-note{margin-top:15px;font-size:11px;line-height:1.5;color:var(--muted)}
+
+/* ============ 12. Админ-панель ============ */
+.modal--admin{padding:24px}
+#adminModalBody{display:flex;width:min(1130px,100%);height:min(90vh,930px);max-height:100%}
+.admin-panel{display:flex;flex:1;flex-direction:column;min-width:0;overflow:hidden;border-radius:28px;background:#F7F2EB;box-shadow:0 46px 110px -26px rgba(0,0,0,.64);animation:modalIn .36s cubic-bezier(.2,.8,.2,1) both}
+.admin-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex:none;padding:22px 28px 18px;border-bottom:1px solid var(--line-soft);background:linear-gradient(180deg,#FCF9F4,#F5F0E8)}
+.admin-title-wrap{min-width:0}
+.admin-title-wrap h2{font-family:var(--serif);font-weight:500;font-size:clamp(25px,2.5vw,33px);line-height:1.05;letter-spacing:-.018em;margin:6px 0 4px}
+.admin-title-wrap p{font-size:12px;line-height:1.5;color:var(--muted)}
+.admin-badge{display:inline-flex;align-items:center;gap:7px;font-size:9.5px;line-height:1.2;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--bronze-ink)}
+.admin-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:24px 28px 28px;-webkit-overflow-scrolling:touch}
+.admin-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:20px;align-items:start}
+.admin-col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.admin-card{min-width:0;padding:22px;border:1px solid var(--line-soft);border-radius:22px;background:var(--paper);box-shadow:0 18px 40px -34px rgba(52,38,24,.4)}
+.admin-card h3{font-family:var(--serif);font-weight:500;font-size:23px;line-height:1.1;letter-spacing:-.012em;margin-bottom:5px}
+.admin-card > p,.admin-card-head p{margin-bottom:15px;font-size:12.5px;line-height:1.55;color:var(--muted)}
+.admin-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}
+.admin-card-head p{margin-bottom:0}
+.admin-count{flex:none;padding-top:6px;font-size:11px;line-height:1.3;font-weight:600;color:var(--muted);white-space:nowrap}
+.stack-3{display:flex;flex-direction:column;gap:12px}
+.stack-4{display:flex;flex-direction:column;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field > span:first-child,.field-label{font-family:var(--sans);font-size:10.5px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink-2)}
+.field input[type="text"],.field input[type="url"],.field input[type="password"],.field input[type="url"]:focus,.field select,.field textarea{width:100%;min-width:0;border:1px solid rgba(31,29,26,.15);border-radius:12px;background:#fff;color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.4;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
+.field input[type="text"],.field input[type="url"],.field input[type="password"],.field select{height:46px;padding:0 13px}
+.field select{padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23775f48' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px}
+.field textarea{min-height:100px;padding:11px 13px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--bronze);box-shadow:0 0 0 3px rgba(154,116,72,.16)}
+.field input::placeholder,.field textarea::placeholder{color:#A99E91;opacity:1}
+.field-hint{font-family:var(--sans);font-size:11px;line-height:1.5;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+.field-error{margin:0;font-size:12px;line-height:1.45;font-weight:600;color:var(--danger)}
+.form-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.checks{display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;min-height:46px;padding:2px 0 0}
+.check{display:inline-flex;align-items:center;gap:7px;font-size:13px;line-height:1.2;color:var(--ink-2);white-space:nowrap;cursor:pointer}
+.check input{width:17px;height:17px;margin:0;accent-color:var(--bronze)}
+.photo-drop{display:flex;align-items:center;gap:14px;min-width:0;padding:12px;border:1.5px dashed rgba(154,116,72,.45);border-radius:16px;background:#FBF7F1;cursor:pointer;transition:border-color .2s,background-color .2s}
+.photo-drop:hover{border-color:var(--bronze);background:#F8F1E7}
+.photo-preview{display:grid;place-items:center;width:82px;height:82px;flex:none;overflow:hidden;border:1px solid var(--line-soft);border-radius:12px;background:#EFE5D8;color:var(--bronze-ink)}
+.photo-preview img{display:block;width:100%;height:100%;object-fit:cover}
+.photo-preview .icon{width:25px;height:25px}
+.photo-drop-text{display:flex;flex-direction:column;gap:3px;min-width:0}
+.photo-drop-text strong{font-size:13.5px;line-height:1.3;font-weight:650;color:var(--ink)}
+.photo-drop-text span{font-size:11.5px;line-height:1.45;color:var(--muted)}
+.photo-drop-text em{font-style:normal;font-size:10px;line-height:1.3;letter-spacing:.05em;text-transform:uppercase;font-weight:600;color:var(--bronze-ink)}
+.photo-meta{margin:-4px 0 0;font-size:11px;line-height:1.45;font-weight:600;color:var(--ok)}
+.tiny{font-size:10.5px !important}
+.admin-list{display:flex;flex-direction:column;gap:8px}
+.admin-item{display:flex;align-items:center;gap:11px;min-width:0;padding:9px 10px;border:1px solid var(--line-soft);border-radius:14px;background:#FFFEFC}
+.admin-thumb{display:grid;place-items:center;width:44px;height:44px;flex:none;overflow:hidden;border-radius:11px;background:#EFE5D8;color:var(--bronze-ink)}
+.admin-thumb--entrance{background:#2C2926;color:#E2C097}
+.admin-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.admin-thumb .icon{width:20px;height:20px}
+.admin-item-info{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.admin-item-info strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13.5px;line-height:1.25;font-weight:650;color:var(--ink)}
+.admin-item-info span{font-size:10.5px;line-height:1.35;color:var(--muted)}
+.admin-item-actions{display:flex;align-items:center;gap:5px;flex:none}
+.mini-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:34px;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink-2);font-family:var(--sans);font-size:11.5px;font-weight:600;line-height:1.2;white-space:nowrap;transition:background-color .2s,border-color .2s,color .2s}
+.mini-btn:hover{border-color:var(--bronze);color:var(--ink)}
+.mini-btn .icon{width:15px;height:15px}
+.mini-btn--quiet{padding:7px;border-color:transparent;background:transparent;color:var(--muted)}
+.mini-btn--quiet:hover{border-color:transparent;background:#FBEFEA;color:var(--danger)}
+.mini-btn--danger{border-color:var(--danger);background:var(--danger);color:#fff}
+.mini-btn--danger:hover{border-color:#94351F;background:#94351F;color:#fff}
+.admin-empty{padding:18px;border:1px dashed var(--line);border-radius:14px;font-size:12.5px;line-height:1.55;color:var(--muted);text-align:center}
+.admin-help{border-style:dashed;background:#F4EEE5;box-shadow:none}
+.admin-help h3{font-size:20px;margin-bottom:8px}
+.admin-help ol{display:flex;flex-direction:column;gap:8px;margin-top:10px;padding-left:19px;font-size:12.5px;line-height:1.55;color:var(--ink-2)}
+.admin-help b{font-weight:650;color:var(--ink)}
+.admin-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex:none;padding:16px 28px;border-top:1px solid var(--line-soft);background:#FBF8F3}
+.admin-foot-copy{min-width:0}
+.admin-foot-note{font-size:11.5px;line-height:1.5;color:var(--muted)}
+.admin-save-status{margin-top:4px;font-size:11.5px;line-height:1.45;font-weight:600;color:var(--ok)}
+.btn-download{flex:none;padding:14px 19px;border-radius:16px;font-size:13.5px;white-space:normal;text-align:center;line-height:1.2}
+
+/* ============ 13. Уведомления ============ */
+.toast{position:fixed;z-index:300;left:50%;bottom:28px;max-width:calc(100% - 32px);padding:13px 22px;border-radius:999px;background:var(--ink);color:#FFF8EE;font-size:13.5px;line-height:1.3;font-weight:600;text-align:center;box-shadow:0 24px 48px -20px rgba(0,0,0,.6);opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .28s,transform .28s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ 14. Адаптивность ============ */
+@media (min-width:1100px){
+  .catalog-hint{display:block}
+}
+@media (max-width:1040px){
+  .hero h1{font-size:clamp(36px,5.6vw,54px)}
+  .adv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .adv-item{padding:26px 24px 24px 0;border-left:none}
+  .adv-item:nth-child(even){padding-left:24px;border-left:1px solid rgba(255,255,255,.14)}
+  .adv-item:nth-child(n+3){margin-top:22px;border-top:1px solid rgba(255,255,255,.14)}
+}
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+  .hero-copy{max-width:720px}
+  .hero-visual{width:min(100%,560px);margin-inline:auto;aspect-ratio:10/10.4}
+  .hero h1{font-size:clamp(38px,7vw,60px)}
+  .hero-lead{max-width:600px}
+  .footer-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-brand{grid-column:1/-1}
+  .footer-brand p{max-width:440px}
+  .admin-grid{grid-template-columns:minmax(0,1fr)}
+  .admin-scroll{padding:20px 20px 24px}
+  .admin-grid{gap:16px}
+}
+@media (max-width:860px){
+  .door-modal{display:block;max-height:100%;overflow-y:auto;border-radius:26px 26px 0 0;-webkit-overflow-scrolling:touch}
+  .modal--door{align-items:flex-end;padding:0}
+  #doorModalBody{width:100%;max-height:94dvh}
+  #doorModalBody > .icon-close{top:12px;right:12px}
+  .door-modal{animation:sheetIn .36s cubic-bezier(.2,.8,.2,1) both}
+  .dm-visual{height:236px;min-height:0}
+  .dm-info{padding:22px 20px calc(26px + env(safe-area-inset-bottom))}
+  .dm-title{padding-right:0}
+  .dm-kicker{padding-right:0}
+  .dm-specs{gap:0 16px}
+  .dm-spec strong{font-size:12.5px}
+  .modal--admin{padding:0;align-items:stretch}
+  #adminModalBody{width:100%;height:100dvh;max-height:none}
+  .admin-panel{border-radius:0}
+  .admin-head{padding:16px 18px 14px}
+  .admin-scroll{padding:16px 16px 22px}
+  .admin-foot{flex-direction:column;align-items:stretch;gap:10px;padding:13px 16px calc(13px + env(safe-area-inset-bottom))}
+  .btn-download{width:100%}
+  .auth-card{padding:32px 22px 24px}
+}
+@media (max-width:760px){
+  .container{width:calc(100% - 32px)}
+  .site-header{background:rgba(247,242,235,.92)}
+  .header-inner{min-height:64px;gap:10px}
+  .brand{gap:10px}
+  .brand-mark{width:34px;height:34px}
+  .brand-name{font-size:clamp(11.5px,3.2vw,14px);letter-spacing:.07em}
+  .brand-loc{font-size:9px;letter-spacing:.19em}
+  .btn-header{padding:11px 13px;font-size:12px;min-height:42px;gap:7px}
+  .btn-header .av-mark{width:17px;height:17px;grid-template-columns:repeat(2,2.4px);grid-auto-rows:2.4px;gap:1.6px}
+  .btn-header .av-mark i{width:2.4px;height:2.4px}
+  .hero{padding-top:22px;padding-bottom:20px}
+  .hero h1{font-size:clamp(34px,9.2vw,46px);letter-spacing:-.024em;margin-top:14px}
+  .hero-kicker{font-size:10.5px;letter-spacing:.16em}
+  .hero-lead{margin-top:18px;font-size:15.5px;line-height:1.58}
+  .hero-actions{margin-top:24px;gap:12px 16px}
+  .hero-actions .btn{flex:1 1 auto;min-width:210px}
+  .hero-avito-link{font-size:13px}
+  .hero-points{gap:10px 18px;margin-top:24px;padding-top:18px}
+  .hero-points li{font-size:12.5px}
+  .hero-visual{width:100%;aspect-ratio:10/10.8;border-radius:26px}
+  .hero-float--top{top:14px;right:14px;font-size:11.5px;padding:8px 12px 8px 10px}
+  .hero-float--bottom{left:14px;bottom:14px;padding:10px 13px 10px 10px;border-radius:16px;gap:10px}
+  .hero-float-text strong{font-size:16.5px}
+  .hero-float-text span{font-size:10.5px}
+  .hero-float-icon{width:36px;height:36px}
+  .section{padding:36px 0}
+  .section-head h2{font-size:clamp(30px,8.6vw,40px)}
+  .section-note{max-width:100%;font-size:13px}
+  .catalog-toolbar{flex-direction:column;align-items:stretch;gap:12px;margin-top:22px}
+  .filters{margin-right:-16px;padding-right:16px;margin-left:0;padding-left:2px}
+  .filter{padding:11px 14px;font-size:13px}
+  .search{flex:none;width:100%;min-width:0}
+  .search input{height:48px;font-size:15px}
+  .catalog-meta{margin:14px 2px 16px}
+  .door-grid{gap:18px}
+  .door-card{border-radius:24px}
+  .door-body{padding:17px 18px 19px}
+  .door-name{font-size:25px}
+  .door-visual{aspect-ratio:15/12.4}
+  .door-more{width:44px;height:44px}
+  .price-value{font-size:28px}
+  .advantages{padding-top:10px;padding-bottom:26px}
+  .adv-panel{border-radius:28px;padding:26px 20px 22px}
+  .adv-head h2{font-size:clamp(30px,8.4vw,38px)}
+  .adv-head > p:last-child{font-size:13px}
+  .adv-grid{grid-template-columns:minmax(0,1fr);margin-top:24px}
+  .adv-item,.adv-item:nth-child(even){padding:22px 0 22px;margin-top:0;border-left:none;border-top:1px solid rgba(255,255,255,.13)}
+  .adv-item:first-child{padding-top:20px;border-top:none}
+  .adv-item h3{margin-top:16px;font-size:24px}
+  .adv-item p{font-size:13.5px}
+  .adv-top{justify-content:flex-start;gap:14px}
+  .adv-icon{order:-1}
+  .adv-num{margin-left:auto}
+  .cta-section{padding-bottom:34px}
+  .cta-panel{border-radius:28px;padding:26px 20px;gap:22px}
+  .cta-copy h2{font-size:clamp(29px,8vw,36px)}
+  .cta-copy p:last-child{font-size:13.5px}
+  .cta-actions{width:100%}
+  .cta-actions .btn{width:100%}
+  .cta-panel::before{right:-70px;top:-80px;width:220px;height:380px}
+  .site-footer{padding-bottom:20px}
+  .footer-top{grid-template-columns:minmax(0,1fr);gap:26px}
+  .footer-brand{grid-column:auto}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:9px;margin-top:28px}
+  .mobile-bar{display:flex;position:fixed;z-index:60;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));align-items:stretch;gap:5px;padding:7px;border:1px solid rgba(255,255,255,.75);border-radius:25px;background:rgba(255,253,249,.9);-webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 22px 46px -18px rgba(48,34,20,.5)}
+  body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  .mb-link{display:flex;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:64px;padding:5px 8px;border-radius:17px;color:var(--ink-2);font-size:10px;line-height:1.1;font-weight:650;letter-spacing:.01em;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+  .mb-link .icon{width:19px;height:19px}
+  .mb-link:active{background:#F1E8DC}
+  .mb-cta{display:flex;flex:1 1 auto;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:50px;padding:10px 12px;border-radius:19px;background:var(--avito);background-size:140% 100%;color:#fff;font-size:12.5px;line-height:1.2;font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:0 14px 28px -14px rgba(124,79,224,.75);-webkit-tap-highlight-color:transparent}
+  .mb-cta .av-mark{width:19px;height:19px;grid-template-columns:repeat(2,2.6px);grid-auto-rows:2.6px;gap:1.8px}
+  .mb-cta .av-mark i{width:2.6px;height:2.6px}
+  .mb-av-short{display:none}
+  .toast{bottom:calc(86px + env(safe-area-inset-bottom));font-size:13px}
+  .modal--auth{align-items:center}
+  .field input[type="text"],.field input[type="url"],.field input[type="password"],.field select,.field textarea{font-size:16px}
+  .search input{font-size:16px}
+  .admin-badge{font-size:9px}
+  .admin-card{padding:18px;border-radius:20px}
+  .admin-title-wrap h2{font-size:26px}
+}
+@media (max-width:620px){
+  .btn-lg{min-height:52px;padding:16px 20px;font-size:14px}
+  .form-row{grid-template-columns:minmax(0,1fr)}
+  .checks{min-height:0;padding-top:4px}
+  .dm-specs{gap:0 14px}
+  .dm-actions .btn{font-size:13px;padding-left:14px;padding-right:14px}
+  .modal--auth{padding:14px;align-items:center}
+  .auth-card{border-radius:26px}
+  .catalog-meta{font-size:12px}
+}
+@media (max-width:420px){
+  .brand-name{letter-spacing:.05em}
+  .hero-actions .btn{min-width:0;flex:1 1 100%}
+  .hero-avito-link{padding-top:4px}
+  .photo-drop{padding:10px;gap:11px}
+  .photo-preview{width:68px;height:68px}
+  .photo-drop-text span{font-size:11px}
+  .admin-head{padding:15px 16px 13px}
+  .admin-scroll{padding:14px 12px 18px}
+  .admin-foot{padding-left:12px;padding-right:12px}
+  .admin-card{padding:16px}
+  .admin-item{padding:8px;gap:9px}
+  .admin-thumb{width:40px;height:40px}
+  .dm-visual{height:210px}
+  .dm-info{padding-left:17px;padding-right:17px}
+  .dm-title{font-size:31px}
+  .dm-note{padding:13px;gap:10px}
+  .dm-note p{font-size:12.5px}
+  .dm-badges{left:14px;top:14px}
+  .dm-cat{left:14px;bottom:14px}
+  .mb-link{min-width:58px;padding-left:5px;padding-right:5px}
+}
+@media (max-width:380px){
+  .brand{gap:8px}
+  .brand-mark{width:30px;height:30px}
+  .brand-name{font-size:11px;letter-spacing:.035em}
+  .brand-loc{font-size:8.5px;letter-spacing:.15em}
+  .btn-header{padding:10px 9px;font-size:11px;gap:6px}
+  .btn-header .av-mark{display:none}
+  .mb-av-full{display:none}
+  .mb-av-short{display:inline}
+  .mb-link{min-width:54px;font-size:9.5px}
+  .mb-cta{font-size:12px;padding-left:10px;padding-right:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#catalog">Перейти к каталогу</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#start" aria-label="One Best Doors — на главную">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="1" y="1" width="46" height="46" rx="13" fill="#1F1D1A"/>
+        <path d="M14.5 37.5V13.2c0-1 .8-1.8 1.8-1.8h15.4c1 0 1.8.8 1.8 1.8v24.3" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M19 37.5V16h10v21.5z" fill="#A4713F"/>
+        <circle cx="26.4" cy="27" r="1.35" fill="#F3E3CE"/>
+        <path d="M14.5 37.5h19" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">One Best Doors</span>
+        <span class="brand-loc">Оренбург</span>
+      </span>
+    </a>
+    <a class="btn btn-avito btn-header" data-avito-link href="https://www.avito.ru/orenburg/remont_i_stroitelstvo/dveri-ASgBAgICAURYnEs" target="_blank" rel="noopener noreferrer">
+      <span class="av-mark av-mark--sm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>Написать на Авито</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="start" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="kicker hero-kicker">Оренбург · салон дверей</p>
+        <h1 id="heroTitle">Надёжные входные и межкомнатные двери <em>под ключ</em></h1>
+        <p class="hero-lead">Доставка по Оренбургу, установка за 1 день и оплата после проверки. Подберём модель под ваш интерьер и возьмём монтаж на себя.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark btn-lg" href="#catalog">Перейти в каталог
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="hero-avito-link" data-avito-link href="https://www.avito.ru/orenburg/remont_i_stroitelstvo/dveri-ASgBAgICAURYnEs" target="_blank" rel="noopener noreferrer">
+            Написать на Авито
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+        <ul class="hero-points">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7h11v10h-11zM13.5 10.5h4l3.5 3.5v3h-7.5"/><circle cx="7" cy="18" r="1.9"/><circle cx="17" cy="18" r="1.9"/></svg>Доставка по Оренбургу</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6 10.5V20h12v-9.5"/><path d="m9.2 15.2 2 2 3.6-3.8"/></svg>Установка за один день</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 5 6.2v5.4c0 4.2 2.9 7.4 7 8.9 4.1-1.5 7-4.7 7-8.9V6.2z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg>Официальная гарантия</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div id="heroArtMount" data-dynamic aria-hidden="true"></div>
+        <div class="hero-float hero-float--top"><span class="hero-float-dot" aria-hidden="true"></span>Оплата после проверки</div>
+        <div class="hero-float hero-float--bottom">
+          <span class="hero-float-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5 6.2v5.4c0 4.2 2.9 7.4 7 8.9 4.1-1.5 7-4.7 7-8.9V6.2z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span>
+          <span class="hero-float-text"><strong>Установка за 1 день</strong><span>аккуратно и в срок</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section catalog" id="catalog" aria-labelledby="catalogTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="kicker">01 — Каталог дверей</p>
+          <h2 id="catalogTitle">Двери с характером — <em>для вашего интерьера</em></h2>
+        </div>
+        <p class="section-note">Цены помогут сориентироваться по бюджету. Актуальное наличие, размеры и итоговую стоимость уточняйте в переписке на Авито.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Фильтр дверей по категориям">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">Все модели <span class="filter-count" data-count="all">6</span></button>
+          <button class="filter" type="button" data-filter="entrance" aria-pressed="false">Входные двери <span class="filter-count" data-count="entrance">2</span></button>
+          <button class="filter" type="button" data-filter="interior" aria-pressed="false">Межкомнатные двери <span class="filter-count" data-count="interior">4</span></button>
+          <button class="filter" type="button" data-filter="hit" aria-pressed="false">Акции и хиты <span class="filter-count" data-count="hit">3</span></button>
+        </div>
+        <div class="search" id="searchWrap" role="search">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <label class="visually-hidden" for="searchInput">Поиск двери по названию</label>
+          <input id="searchInput" type="search" inputmode="search" placeholder="Поиск по названию" autocomplete="off" spellcheck="false">
+          <button class="search-clear" id="searchClear" type="button" aria-label="Очистить поиск">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="catalog-meta">
+        <p class="results-count" id="resultsCount" aria-live="polite"></p>
+        <p class="catalog-hint">Нажмите на карточку, чтобы открыть подробности</p>
+      </div>
+
+      <div class="door-grid" id="doorGrid" data-dynamic></div>
+      <noscript><p class="section-note" style="margin-top:18px">Для отображения каталога и оформления заказа включите JavaScript в браузере.</p></noscript>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <span class="empty-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></span>
+        <h3>Ничего не нашлось</h3>
+        <p>Попробуйте изменить название или сбросить фильтр. А если нужной модели нет в каталоге — напишите менеджеру на Авито: подберём похожую.</p>
+        <button class="btn btn-dark btn-sm" id="emptyReset" type="button">Показать все модели</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="advantages" id="advantages" aria-labelledby="advTitle">
+    <div class="container">
+      <div class="adv-panel">
+        <div class="adv-head">
+          <div>
+            <p class="kicker kicker--light">02 — Почему мы</p>
+            <h2 id="advTitle">Заботы о двери — <em>на нас</em></h2>
+          </div>
+          <p>От выбора модели до подписанного акта. Вы получаете готовый результат, а не длинный список дел.</p>
+        </div>
+        <div class="adv-grid">
+          <article class="adv-item">
+            <div class="adv-top"><span class="adv-num">01</span><span class="adv-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7h11v10h-11zM13.5 10.5h4l3.5 3.5v3h-7.5"/><circle cx="7" cy="18" r="1.9"/><circle cx="17" cy="18" r="1.9"/></svg></span></div>
+            <h3>Доставка по Оренбургу</h3>
+            <p>Организуем доставку по городу и согласуем удобное время. Стоимость и сроки подтвердим в переписке на Авито.</p>
+          </article>
+          <article class="adv-item">
+            <div class="adv-top"><span class="adv-num">02</span><span class="adv-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5 6.2v5.4c0 4.2 2.9 7.4 7 8.9 4.1-1.5 7-4.7 7-8.9V6.2z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></span></div>
+            <h3>Официальная гарантия</h3>
+            <p>На двери и монтажные работы. Все гарантийные обязательства фиксируем в договоре, а не на словах.</p>
+          </article>
+          <article class="adv-item">
+            <div class="adv-top"><span class="adv-num">03</span><span class="adv-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5M6 10.5V20h12v-9.5"/><path d="m9.2 15.2 2 2 3.6-3.8"/></svg></span></div>
+            <h3>Монтаж под ключ</h3>
+            <p>Доставка, демонтаж старой двери, установка и вывоз мусора. Приедем со своим инструментом и защитим мебель.</p>
+          </article>
+          <article class="adv-item">
+            <div class="adv-top"><span class="adv-num">04</span><span class="adv-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="12.5" rx="2.5"/><path d="M3.5 10h17M15.5 14.3h1.8"/></svg></span></div>
+            <h3>Оплата после проверки</h3>
+            <p>Сначала принимаете работу, затем оплачиваете. Без предоплаты за монтаж и без скрытых доплат в конце.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-panel">
+        <div class="cta-copy">
+          <p class="kicker">Подобрать дверь</p>
+          <h2 id="ctaTitle">Не нашли подходящую модель?</h2>
+          <p>В каталоге — далеко не все варианты. Напишите менеджеру на Авито: подберём дверь под ваш проём, стиль интерьера и бюджет.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-avito btn-lg" data-avito-link href="https://www.avito.ru/orenburg/remont_i_stroitelstvo/dveri-ASgBAgICAURYnEs" target="_blank" rel="noopener noreferrer">
+            <span class="av-mark av-mark--sm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            Написать на Авито
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <span class="cta-note">Все заказы оформляются в переписке на Авито</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#start" aria-label="One Best Doors — наверх">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="1" y="1" width="46" height="46" rx="13" fill="#1F1D1A"/>
+            <path d="M14.5 37.5V13.2c0-1 .8-1.8 1.8-1.8h15.4c1 0 1.8.8 1.8 1.8v24.3" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M19 37.5V16h10v21.5z" fill="#A4713F"/>
+            <circle cx="26.4" cy="27" r="1.35" fill="#F3E3CE"/>
+            <path d="M14.5 37.5h19" fill="none" stroke="#F5F0E8" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text"><span class="brand-name">One Best Doors</span><span class="brand-loc">Оренбург</span></span>
+        </a>
+        <p>Двери под ключ в Оренбурге: доставка и установка. Помогаем выбрать модель, которая радует каждый день.</p>
+        <a class="btn btn-avito btn-sm" data-avito-link href="https://www.avito.ru/orenburg/remont_i_stroitelstvo/dveri-ASgBAgICAURYnEs" target="_blank" rel="noopener noreferrer">
+          <span class="av-mark av-mark--sm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          Написать на Авито
+        </a>
+      </div>
+      <div class="footer-col">
+        <h3>Каталог</h3>
+        <a href="#catalog" data-jump-filter="all">Все модели</a>
+        <a href="#catalog" data-jump-filter="entrance">Входные двери</a>
+        <a href="#catalog" data-jump-filter="interior">Межкомнатные двери</a>
+        <a href="#catalog" data-jump-filter="hit">Акции и хиты</a>
+      </div>
+      <div class="footer-col">
+        <h3>Покупателям</h3>
+        <a href="#advantages">Доставка по Оренбургу</a>
+        <a href="#advantages">Монтаж под ключ</a>
+        <a href="#advantages">Гарантия на работы</a>
+      </div>
+      <div class="footer-col">
+        <h3>Связь</h3>
+        <p>Оренбург<br>Оформление заказа — в переписке на Авито.</p>
+        <p>Напишите менеджеру: уточним наличие размера, рассчитаем доставку и согласуем удобное время.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="footerYear">2026</span> One Best Doors · Оренбург</span>
+      <span>Оформление и оплата заказа — через официальный профиль на Авито.</span>
+      <button class="admin-link" id="adminTrigger" type="button" aria-haspopup="dialog">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+        Управление каталогом
+      </button>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Быстрая навигация">
+  <a class="mb-link" href="#catalog">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.8"/><rect x="13" y="4" width="7" height="7" rx="1.8"/><rect x="4" y="13" width="7" height="7" rx="1.8"/><rect x="13" y="13" width="7" height="7" rx="1.8"/></svg>
+    <span>Каталог</span>
+  </a>
+  <a class="mb-link" href="#advantages">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 5 6.2v5.4c0 4.2 2.9 7.4 7 8.9 4.1-1.5 7-4.7 7-8.9V6.2z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg>
+    <span>Преимущества</span>
+  </a>
+  <a class="mb-cta" data-avito-link href="https://www.avito.ru/orenburg/remont_i_stroitelstvo/dveri-ASgBAgICAURYnEs" target="_blank" rel="noopener noreferrer">
+    <span class="av-mark av-mark--sm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="mb-av-full">Написать на Авито</span>
+    <span class="mb-av-short">Авито</span>
+  </a>
+</nav>
+
+<div class="modal modal--door" id="doorModal" hidden>
+  <div class="modal-backdrop" data-close="doorModal"></div>
+  <div id="doorModalBody" data-dynamic></div>
+</div>
+
+<div class="modal modal--admin" id="adminModal" hidden>
+  <div class="modal-backdrop" data-close="adminModal"></div>
+  <div id="adminModalBody" data-dynamic></div>
+</div>
+
+<div class="modal modal--auth" id="authModal" hidden>
+  <div class="modal-backdrop" data-close="authModal"></div>
+  <div class="auth-card" id="authCard" role="dialog" aria-modal="true" aria-labelledby="authTitle" tabindex="-1">
+    <button class="icon-close" type="button" data-close="authModal" aria-label="Закрыть окно входа">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <span class="auth-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5M12 14.5v2.5"/></svg></span>
+    <p class="kicker">Только для владельца</p>
+    <h2 id="authTitle">Управление каталогом</h2>
+    <p class="auth-text">Введите пароль, чтобы открыть панель управления сайтом.</p>
+    <form class="auth-form" id="authForm" novalidate>
+      <label class="field">
+        <span>Пароль</span>
+        <input id="authPassword" name="password" type="password" inputmode="numeric" autocomplete="current-password" placeholder="Пароль" aria-describedby="authError" data-autofocus>
+      </label>
+      <p class="field-error auth-error" id="authError" role="alert" aria-live="assertive" hidden></p>
+      <button class="btn btn-dark btn-block" type="submit">Войти в панель</button>
+    </form>
+    <p class="auth-note">Панель не отображается в обычном меню и предназначена только для владельца сайта.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script id="site-data" type="application/json">
+{
+  "rev": 1,
+  "avitoUrl": "https://www.avito.ru/orenburg/remont_i_stroitelstvo/dveri-ASgBAgICAURYnEs",
+  "doors": [
+    {
+      "id": "nord-line-graphite",
+      "name": "Nord Line Graphite",
+      "category": "entrance",
+      "price": 34900,
+      "badges": ["stock", "hit"],
+      "specs": ["Материал: сталь 1,5 мм", "Наполнение: минеральная плита", "Размер: 860 × 2050 мм", "Замок: 4 класс", "Гарантия: 5 лет"],
+      "art": "nord",
+      "photo": null,
+      "avitoUrl": ""
+    },
+    {
+      "id": "nova-shampan",
+      "name": "Nova Shampan",
+      "category": "interior",
+      "price": 18900,
+      "badges": ["stock"],
+      "specs": ["Материал: массив сосны", "Покрытие: эмаль «шампань»", "Размер: 800 × 2000 мм", "Стекло: матовое", "Гарантия: 3 года"],
+      "art": "champan",
+      "photo": null,
+      "avitoUrl": ""
+    },
+    {
+      "id": "oak-provence",
+      "name": "Oak Provence",
+      "category": "interior",
+      "price": 22500,
+      "badges": ["stock", "hit"],
+      "specs": ["Материал: шпон дуба", "Стекло: матовое, бронзовая латунь", "Размер: 800 × 2000 мм", "Петли: скрытые", "Гарантия: 3 года"],
+      "art": "oak",
+      "photo": null,
+      "avitoUrl": ""
+    },
+    {
+      "id": "loft-bronze",
+      "name": "Loft Bronze",
+      "category": "entrance",
+      "price": 41900,
+      "badges": ["stock"],
+      "specs": ["Материал: сталь и массив", "Стекло: бронзовый рифлёный", "Размер: 900 × 2050 мм", "Замок: 3 класс", "Гарантия: 5 лет"],
+      "art": "loft",
+      "photo": null,
+      "avitoUrl": ""
+    },
+    {
+      "id": "milano-classic",
+      "name": "Milano Classic",
+      "category": "interior",
+      "price": 24900,
+      "badges": ["stock"],
+      "specs": ["Материал: массив ольхи", "Покрытие: эмаль «слоновая кость»", "Размер: 800 × 2000 мм", "Петли: скрытые", "Гарантия: 3 года"],
+      "art": "milano",
+      "photo": null,
+      "avitoUrl": ""
+    },
+    {
+      "id": "vogue-graphite",
+      "name": "Vogue Graphite",
+      "category": "interior",
+      "price": 27900,
+      "badges": ["hit"],
+      "specs": ["Материал: МДФ и стекло", "Профиль: анодированный алюминий", "Размер: 800 × 2000 мм", "Стекло: рифлёное", "Гарантия: 3 года"],
+      "art": "vogue",
+      "photo": null,
+      "avitoUrl": ""
+    }
+  ]
+}
+</script>
+
+<script>
+(() => {
+  'use strict';
+  const ADMIN_PASSWORD = '1604';
+  const LS_KEY = 'obd_catalog_v1';
+  const FALLBACK_AVITO = 'https://www.avito.ru/orenburg';
+  const ART_KEYS = ['nord', 'champan', 'oak', 'loft', 'milano', 'vogue', 'generic'];
+
+  const ICON_PATHS = {
+    arrow: '<path d="M4 12h15M13 6l6 6-6 6"/>',
+    arrowUpRight: '<path d="M7 17 17 7M9 7h8v8"/>',
+    check: '<path d="m5 12.5 4.3 4.3L19 6.8"/>',
+    close: '<path d="M6 6l12 12M18 6 6 18"/>',
+    search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+    copy: '<rect x="9" y="9" width="10.5" height="11" rx="2.5"/><path d="M15.5 6.5V5.8A2.3 2.3 0 0 0 13.2 3.5H5.8A2.3 2.3 0 0 0 3.5 5.8v7.4a2.3 2.3 0 0 0 2.3 2.3h.7"/>',
+    image: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 17 4.7-4.7 3 3 2.6-2.6 4.7 4.7"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    download: '<path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19.5h14"/>',
+    trash: '<path d="M4.5 7h15M9.5 7V5.2h5V7M6.8 7l.8 12.3h8.8L17.2 7M10 10.5v6M14 10.5v6"/>',
+    lock: '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5M12 14.5v2.5"/>',
+    star: '<path d="m12 3.6 2.5 5.2 5.7.8-4.1 4 1 5.7L12 16.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z" fill="currentColor" stroke="none"/>',
+    shield: '<path d="M12 3.5 5 6.2v5.4c0 4.2 2.9 7.4 7 8.9 4.1-1.5 7-4.7 7-8.9V6.2z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/>',
+    ruler: '<path d="M3.5 15.8 15.8 3.5l4.7 4.7L8.2 20.5z"/><path d="m7.5 11.8 1.8 1.8M10.5 8.8l1.8 1.8M13.5 5.8l1.8 1.8"/>',
+    wallet: '<rect x="3.5" y="6" width="17" height="12.5" rx="2.5"/><path d="M3.5 10h17M15.5 14.3h1.8"/>',
+    key: '<circle cx="8" cy="15.5" r="3.5"/><path d="m10.6 13 8.4-8.4M16.5 7.1l2.4 2.4M14 9.6l2.4 2.4"/>',
+    clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+    house: '<path d="M4 11.5 12 4l8 7.5M6 10.5V20h12v-9.5"/><path d="m9.2 15.2 2 2 3.6-3.8"/>',
+    chat: '<path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3.5v-3.5A2 2 0 0 1 4 14z"/>'
+  };
+
+  const ESC_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ESC_MAP[ch]);
+
+  function icon(name, cls) {
+    return '<svg class="icon' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICON_PATHS[name] || '') + '</svg>';
+  }
+
+  function avMark(cls) {
+    return '<span class="av-mark' + (cls ? ' ' + cls : '') + '" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
+  }
+
+  function cleanUrl(raw) {
+    if (typeof raw !== 'string') return '';
+    const value = raw.trim();
+    if (!value) return '';
+    try {
+      const parsed = new URL(value);
+      if (parsed.protocol === 'http:' || parsed.protocol === 'https:') return parsed.href;
+    } catch (e) { /* некорректный адрес */ }
+    return '';
+  }
+
+  function formatPrice(value) {
+    const number = Math.round(Number(value) || 0);
+    return number.toLocaleString('ru-RU');
+  }
+
+  function plural(n, one, few, many) {
+    const n10 = n % 10;
+    const n100 = n % 100;
+    if (n10 === 1 && n100 !== 11) return one;
+    if (n10 >= 2 && n10 <= 4 && (n100 < 10 || n100 >= 20)) return few;
+    return many;
+  }
+
+  function parseSpec(line) {
+    const text = String(line == null ? '' : line).trim();
+    const index = text.indexOf(':');
+    if (index > 0 && index <= 30) {
+      return { label: text.slice(0, index).trim(), value: text.slice(index + 1).trim() };
+    }
+    return { label: '', value: text };
+  }
+
+  function categoryLabel(category) {
+    return category === 'entrance' ? 'Входная дверь' : 'Межкомнатная дверь';
+  }
+
+  let uidSeq = 0;
+  function uid(prefix) {
+    uidSeq += 1;
+    return (prefix || 'a') + uidSeq.toString(36);
+  }
+
+  /* ================= SVG-иллюстрации дверей ================= */
+
+  function artNord(u, label) {
+    return `<svg class="door-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}">
+      <defs>
+        <linearGradient id="${u}wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E1D7C9"/><stop offset=".55" stop-color="#CFC2B1"/><stop offset="1" stop-color="#B9A995"/></linearGradient>
+        <linearGradient id="${u}floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BA8E5F"/><stop offset="1" stop-color="#966C41"/></linearGradient>
+        <linearGradient id="${u}sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDF7EC"/><stop offset="1" stop-color="#E2CDB2"/></linearGradient>
+        <linearGradient id="${u}leaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3D3C3A"/><stop offset=".45" stop-color="#2B2A28"/><stop offset="1" stop-color="#1B1A19"/></linearGradient>
+        <linearGradient id="${u}frame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3F3C39"/><stop offset="1" stop-color="#1E1D1C"/></linearGradient>
+        <linearGradient id="${u}metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E1BD8D"/><stop offset=".5" stop-color="#B18757"/><stop offset="1" stop-color="#87633D"/></linearGradient>
+        <radialGradient id="${u}sun" cx=".16" cy=".1" r=".82"><stop offset="0" stop-color="#FFF6E8" stop-opacity=".88"/><stop offset=".5" stop-color="#FFF6E8" stop-opacity=".16"/><stop offset="1" stop-color="#FFF6E8" stop-opacity="0"/></radialGradient>
+        <filter id="${u}blur" x="-40%" y="-120%" width="180%" height="340%"><feGaussianBlur stdDeviation="9"/></filter>
+        <clipPath id="${u}win"><path d="M54 386V174a60 60 0 0 1 120 0v212Z"/></clipPath>
+      </defs>
+      <rect width="600" height="452" fill="url(#${u}wall)"/>
+      <rect x="20" y="34" width="152" height="374" rx="2" fill="none" stroke="#B6A693" stroke-opacity=".5"/>
+      <rect x="27" y="41" width="138" height="360" rx="1" fill="none" stroke="#D8CBBA" stroke-opacity=".55"/>
+      <path d="M54 386V174a60 60 0 0 1 120 0v212Z" fill="url(#${u}sky)"/>
+      <g clip-path="url(#${u}win)">
+        <path d="M54 386V174a60 60 0 0 1 120 0v212Z" fill="url(#${u}sky)"/>
+        <path d="M54 322 174 252M54 362 174 302" stroke="#FFFFFF" stroke-opacity=".34" stroke-width="15"/>
+        <path d="M114 112V386M54 254H174" stroke="#E7DAC7" stroke-width="5"/>
+        <path d="M114 112V386M54 254H174" stroke="#CBB89F" stroke-opacity=".6" stroke-width="1"/>
+      </g>
+      <rect x="40" y="386" width="148" height="9" rx="2" fill="#F0E6D8"/>
+      <rect x="46" y="395" width="136" height="9" fill="#7C6047" opacity=".15"/>
+      <rect x="0" y="452" width="600" height="68" fill="url(#${u}floor)"/>
+      <path d="M30 520 96 452M142 520 186 452M300 520V452M448 520 414 452M572 520 522 452M0 478H600M0 502H600" fill="none" stroke="#7B5833" stroke-opacity=".32" stroke-width="1.2"/>
+      <rect x="0" y="438" width="600" height="14" fill="#EDE4D7"/>
+      <rect x="0" y="438" width="600" height="2" fill="#C9B8A3"/>
+      <rect x="452" y="140" width="92" height="122" rx="1" fill="#F2EADF" stroke="#2B2825" stroke-width="4"/>
+      <path d="M472 244V198a24 24 0 0 1 48 0v46Z" fill="#C39A6D" opacity=".85"/>
+      <path d="M486 244v-30a12 12 0 0 1 24 0v30Z" fill="#F2EADF" opacity=".55"/>
+      <path d="M466 262h72" stroke="#2B2825" stroke-opacity=".25" stroke-width="1.5"/>
+      <rect x="426" y="336" width="154" height="7" rx="3" fill="#26231F"/>
+      <rect x="438" y="343" width="5" height="112" fill="#26231F"/><rect x="563" y="343" width="5" height="112" fill="#26231F"/>
+      <rect x="438" y="388" width="130" height="4" fill="#26231F"/>
+      <path d="M490 336c-2-22 3-38 15-42 12 4 17 20 15 42Z" fill="#E6D8C6"/>
+      <path d="M505 296c-2-24-10-42-22-58M507 296c2-26 12-38 26-50M506 296c-1-18 3-34 6-46" fill="none" stroke="#9B7B57" stroke-width="1.8" stroke-linecap="round"/>
+      <g fill="#C7A47C">
+        <ellipse cx="483" cy="240" rx="5" ry="9" transform="rotate(-28 483 240)"/>
+        <ellipse cx="476" cy="262" rx="4" ry="8" transform="rotate(-36 476 262)"/>
+        <ellipse cx="534" cy="248" rx="5" ry="9" transform="rotate(24 534 248)"/>
+        <ellipse cx="540" cy="270" rx="4" ry="8" transform="rotate(30 540 270)"/>
+        <ellipse cx="514" cy="232" rx="4" ry="8" transform="rotate(8 514 232)"/>
+      </g>
+      <rect x="548" y="322" width="26" height="14" rx="2" fill="#D8C7B1"/><rect x="546" y="316" width="30" height="7" rx="2" fill="#C9B49A"/>
+      <ellipse cx="305" cy="469" rx="150" ry="20" fill="#3A2A1C" opacity=".26" filter="url(#${u}blur)"/>
+      <rect x="212" y="48" width="176" height="404" rx="5" fill="url(#${u}frame)"/>
+      <rect x="212" y="48" width="176" height="404" rx="5" fill="none" stroke="#57524D" stroke-opacity=".5"/>
+      <rect x="220" y="56" width="160" height="396" fill="#0E0D0C"/>
+      <rect x="222" y="58" width="156" height="394" fill="url(#${u}leaf)"/>
+      <g fill="none" stroke="#5A5651" stroke-width="1.4" opacity=".55"><path d="M246 76V434M268 76V434M290 76V434M312 76V434M334 76V434M356 76V434"/></g>
+      <g fill="none" stroke="#FFFFFF" stroke-width=".8" opacity=".1"><path d="M248 76V434M270 76V434M292 76V434M314 76V434M336 76V434M358 76V434"/></g>
+      <rect x="222" y="58" width="156" height="394" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>
+      <rect x="230" y="68" width="140" height="374" fill="none" stroke="#0F0E0D" stroke-opacity=".5"/>
+      <path d="M222 150H378M222 360H378" stroke="#0A0908" stroke-opacity=".45" stroke-width="2"/>
+      <path d="M222 152H378M222 362H378" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="1"/>
+      <rect x="352" y="240" width="12" height="93" rx="6" fill="#141312" opacity=".45"/>
+      <rect x="350" y="238" width="12" height="92" rx="6" fill="url(#${u}metal)"/>
+      <rect x="331" y="250" width="24" height="10" rx="5" fill="url(#${u}metal)"/>
+      <rect x="353" y="263" width="5" height="38" rx="2.5" fill="#FFFFFF" opacity=".22"/>
+      <circle cx="356" cy="352" r="6" fill="url(#${u}metal)"/><circle cx="356" cy="352" r="2.2" fill="#2A2118"/>
+      <rect width="600" height="520" fill="url(#${u}sun)"/>
+    </svg>`;
+  }
+
+  function artLoft(u, label) {
+    return `<svg class="door-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}">
+      <defs>
+        <linearGradient id="${u}wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9C1B8"/><stop offset=".55" stop-color="#B3AAA0"/><stop offset="1" stop-color="#9C9389"/></linearGradient>
+        <linearGradient id="${u}floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ABA49B"/><stop offset="1" stop-color="#8A837B"/></linearGradient>
+        <linearGradient id="${u}leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A7350"/><stop offset=".5" stop-color="#76543A"/><stop offset="1" stop-color="#523927"/></linearGradient>
+        <linearGradient id="${u}glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D3A2"/><stop offset=".5" stop-color="#D69A5F"/><stop offset="1" stop-color="#A96C3D"/></linearGradient>
+        <linearGradient id="${u}bronze" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E2BF90"/><stop offset=".5" stop-color="#B3885A"/><stop offset="1" stop-color="#86623D"/></linearGradient>
+        <radialGradient id="${u}glow" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#FFF0D6" stop-opacity=".85"/><stop offset="1" stop-color="#FFF0D6" stop-opacity="0"/></radialGradient>
+        <radialGradient id="${u}sun" cx=".82" cy=".06" r=".8"><stop offset="0" stop-color="#FFF4E4" stop-opacity=".7"/><stop offset=".5" stop-color="#FFF4E4" stop-opacity=".12"/><stop offset="1" stop-color="#FFF4E4" stop-opacity="0"/></radialGradient>
+        <filter id="${u}blur" x="-40%" y="-120%" width="180%" height="340%"><feGaussianBlur stdDeviation="9"/></filter>
+        <filter id="${u}soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+        <clipPath id="${u}glassClip"><rect x="258" y="86" width="76" height="328" rx="10"/></clipPath>
+      </defs>
+      <rect width="600" height="452" fill="url(#${u}wall)"/>
+      <ellipse cx="140" cy="200" rx="170" ry="110" fill="#DDD6CD" opacity=".2" filter="url(#${u}soft)"/>
+      <ellipse cx="80" cy="420" rx="150" ry="90" fill="#8E857B" opacity=".25" filter="url(#${u}soft)"/>
+      <rect x="484" y="0" width="116" height="452" fill="#8E633F"/>
+      <g fill="none" stroke="#5F4129" stroke-width="1.6" opacity=".6"><path d="M500 0V452M517 0V452M534 0V452M551 0V452M568 0V452M585 0V452"/></g>
+      <g fill="none" stroke="#B98B61" stroke-width="1" opacity=".35"><path d="M501.5 0V452M518.5 0V452M535.5 0V452M552.5 0V452M569.5 0V452M586.5 0V452"/></g>
+      <rect x="0" y="452" width="600" height="68" fill="url(#${u}floor)"/>
+      <path d="M24 520 90 452M160 520 198 452M470 520 440 452M590 520 560 452M0 484H600" fill="none" stroke="#6F6860" stroke-opacity=".3" stroke-width="1.2"/>
+      <rect x="0" y="438" width="484" height="14" fill="#D8D1C8"/>
+      <rect x="0" y="438" width="484" height="2" fill="#B7AEA3"/>
+      <path d="M84 452 94 392H148L158 452Z" fill="#262524"/>
+      <rect x="88" y="384" width="66" height="13" rx="5" fill="#34322F"/>
+      <g fill="none" stroke="#5E4E3E" stroke-width="3" stroke-linecap="round">
+        <path d="M116 384C112 340 100 300 86 268"/>
+        <path d="M120 384C126 336 142 296 160 264"/>
+        <path d="M118 384C118 334 122 286 128 238"/>
+      </g>
+      <g fill="#5F7058">
+        <ellipse cx="78" cy="276" rx="27" ry="15" transform="rotate(-38 78 276)"/>
+        <ellipse cx="100" cy="308" rx="24" ry="13" transform="rotate(-18 100 308)"/>
+        <ellipse cx="160" cy="270" rx="27" ry="15" transform="rotate(34 160 270)"/>
+        <ellipse cx="176" cy="312" rx="23" ry="13" transform="rotate(18 176 312)"/>
+        <ellipse cx="132" cy="246" rx="24" ry="14" transform="rotate(78 132 246)"/>
+        <ellipse cx="186" cy="352" rx="22" ry="12" transform="rotate(10 186 352)"/>
+      </g>
+      <g fill="none" stroke="#465440" stroke-width="1.2" opacity=".7">
+        <path d="M56 288 100 264M124 318 78 296M138 284 182 256M156 322 196 302M122 268V224M168 362H204"/>
+      </g>
+      <rect x="246" y="462" width="108" height="32" rx="5" fill="#252422"/>
+      <rect x="252" y="467" width="96" height="22" rx="3" fill="none" stroke="#4B4743" stroke-width="1.2"/>
+      <ellipse cx="304" cy="469" rx="138" ry="18" fill="#2B241E" opacity=".34" filter="url(#${u}blur)"/>
+      <rect x="212" y="48" width="176" height="404" rx="4" fill="#1C1B1A"/>
+      <rect x="212" y="48" width="176" height="404" rx="4" fill="none" stroke="#4B4743" stroke-opacity=".6"/>
+      <rect x="220" y="56" width="160" height="396" fill="#0B0B0A"/>
+      <rect x="222" y="58" width="156" height="394" fill="url(#${u}leaf)"/>
+      <g fill="none" stroke="#C79B68" stroke-width="1" opacity=".14">
+        <path d="M232 58V452M240 58V452M256 58V452M264 58V452M342 58V452M350 58V452M366 58V452M374 58V452"/>
+      </g>
+      <rect x="222" y="58" width="156" height="394" fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <rect x="234" y="70" width="132" height="370" fill="none" stroke="#2E2119" stroke-opacity=".55"/>
+      <g clip-path="url(#${u}glassClip)">
+        <rect x="258" y="86" width="76" height="328" fill="url(#${u}glass)"/>
+        <ellipse cx="286" cy="180" rx="44" ry="92" fill="url(#${u}glow)"/>
+        <g fill="none" stroke="#FFE9C7" stroke-width="1.7" opacity=".36">
+          <path d="M264 86V414M270 86V414M276 86V414M282 86V414M288 86V414M294 86V414M300 86V414M306 86V414M312 86V414M318 86V414M324 86V414M330 86V414"/>
+        </g>
+        <g fill="none" stroke="#7E4D28" stroke-width="1.3" opacity=".25">
+          <path d="M267 86V414M279 86V414M291 86V414M303 86V414M315 86V414M327 86V414"/>
+        </g>
+        <path d="M250 400 344 142V190L250 448Z" fill="#FFFFFF" opacity=".1"/>
+      </g>
+      <rect x="258" y="86" width="76" height="328" rx="10" fill="none" stroke="#C79B68" stroke-width="3"/>
+      <rect x="262" y="90" width="68" height="320" rx="7" fill="none" stroke="#5A3D28" stroke-opacity=".5" stroke-width="1"/>
+      <rect x="218" y="112" width="7" height="16" rx="2" fill="url(#${u}bronze)"/><rect x="218" y="378" width="7" height="16" rx="2" fill="url(#${u}bronze)"/>
+      <rect x="350" y="232" width="12" height="84" rx="6" fill="#171412" opacity=".5"/>
+      <rect x="348" y="230" width="12" height="84" rx="6" fill="url(#${u}bronze)"/>
+      <rect x="328" y="242" width="26" height="10" rx="5" fill="url(#${u}bronze)"/>
+      <rect x="351" y="250" width="5" height="34" rx="2.5" fill="#FFFFFF" opacity=".2"/>
+      <circle cx="354" cy="334" r="5.5" fill="url(#${u}bronze)"/>
+      <rect width="600" height="520" fill="url(#${u}sun)"/>
+    </svg>`;
+  }
+
+  function heroArt() {
+    return `<svg viewBox="0 0 600 660" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Светлый интерьер с деревянной дверью и оливковым деревом">
+      <defs>
+        <linearGradient id="hWall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1E8DB"/><stop offset=".55" stop-color="#E5D8C6"/><stop offset="1" stop-color="#D2C0AA"/></linearGradient>
+        <linearGradient id="hFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CBB69D"/><stop offset="1" stop-color="#A98D74"/></linearGradient>
+        <linearGradient id="hOak" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D3A674"/><stop offset=".5" stop-color="#B98A5B"/><stop offset="1" stop-color="#996D44"/></linearGradient>
+        <linearGradient id="hGlass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4E0"/><stop offset=".5" stop-color="#F1C48F"/><stop offset="1" stop-color="#D99B60"/></linearGradient>
+        <linearGradient id="hBronze" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E4C193"/><stop offset=".5" stop-color="#B3885A"/><stop offset="1" stop-color="#8B6841"/></linearGradient>
+        <linearGradient id="hFrame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#584536"/><stop offset="1" stop-color="#33281F"/></linearGradient>
+        <radialGradient id="hGlow" cx=".82" cy=".06" r=".88"><stop offset="0" stop-color="#FFF8EC" stop-opacity=".95"/><stop offset=".42" stop-color="#FFF8EC" stop-opacity=".22"/><stop offset="1" stop-color="#FFF8EC" stop-opacity="0"/></radialGradient>
+        <radialGradient id="hGlassGlow" cx=".5" cy=".28" r=".68"><stop offset="0" stop-color="#FFF9EE" stop-opacity=".92"/><stop offset="1" stop-color="#FFF9EE" stop-opacity="0"/></radialGradient>
+        <filter id="hBlur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+        <filter id="hSoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter>
+        <clipPath id="hGlassClip"><path d="M164 552V306a108 108 0 0 1 216 0v246Z"/></clipPath>
+        <clipPath id="hLeafClip"><path d="M110 592V306a162 162 0 0 1 324 0v286Z"/></clipPath>
+      </defs>
+      <rect width="600" height="592" fill="url(#hWall)"/>
+      <path d="M0 0H600V592H0Z" fill="url(#hGlow)"/>
+      <path d="M0 592H600V660H0Z" fill="url(#hFloor)"/>
+      <path d="M0 620H600M0 642H600M120 660 150 592M330 660 330 592M520 660 480 592" fill="none" stroke="#8B6F58" stroke-opacity=".26" stroke-width="1.2"/>
+      <path d="M76 600V310A196 196 0 0 1 468 310V600Z" fill="#2E2620"/>
+      <path d="M76 600V310A196 196 0 0 1 468 310" fill="none" stroke="#6C5947" stroke-opacity=".7" stroke-width="2"/>
+      <path d="M94 600V314A178 178 0 0 1 450 314V600Z" fill="url(#hFrame)"/>
+      <path d="M110 592V306a162 162 0 0 1 324 0v286Z" fill="url(#hOak)"/>
+      <g clip-path="url(#hLeafClip)">
+        <g fill="none" stroke="#8A6038" stroke-width="1.3" opacity=".22">
+          <path d="M124 592V336M134 592V320M416 592V336M426 592V320M144 590C150 540 140 498 146 466M404 590C398 552 406 516 400 482"/>
+        </g>
+        <rect x="110" y="146" width="12" height="446" fill="#FFFFFF" opacity=".08"/>
+      </g>
+      <path d="M164 552V306a108 108 0 0 1 216 0v246Z" fill="url(#hGlass)"/>
+      <g clip-path="url(#hGlassClip)">
+        <ellipse cx="250" cy="330" rx="130" ry="170" fill="url(#hGlassGlow)"/>
+        <g fill="none" stroke="#FFF6E6" stroke-width="2" opacity=".5">
+          <path d="M170 198V552M179 198V552M188 198V552M197 198V552M206 198V552M215 198V552M224 198V552M233 198V552M242 198V552M251 198V552M260 198V552M269 198V552M278 198V552M287 198V552M296 198V552M305 198V552M314 198V552M323 198V552M332 198V552M341 198V552M350 198V552M359 198V552M368 198V552M377 198V552"/>
+        </g>
+        <g fill="none" stroke="#B2723E" stroke-width="1.2" opacity=".24">
+          <path d="M174.5 198V552M183.5 198V552M192.5 198V552M201.5 198V552M210.5 198V552M219.5 198V552M228.5 198V552M237.5 198V552M246.5 198V552M255.5 198V552M264.5 198V552M273.5 198V552M282.5 198V552M291.5 198V552M300.5 198V552M309.5 198V552M318.5 198V552M327.5 198V552M336.5 198V552M345.5 198V552M354.5 198V552M363.5 198V552M372.5 198V552"/>
+        </g>
+        <path d="M150 430 262 198H320L198 470Z" fill="#FFFFFF" opacity=".12"/>
+      </g>
+      <path d="M164 552V306a108 108 0 0 1 216 0v246" fill="none" stroke="url(#hBronze)" stroke-width="6"/>
+      <path d="M160 456H384M160 552H384" fill="none" stroke="#5F4129" stroke-opacity=".55" stroke-width="8"/>
+      <path d="M160 454H384M160 550H384" fill="none" stroke="url(#hBronze)" stroke-width="4"/>
+      <path d="M114 590V306a158 158 0 0 1 316 0v284" fill="none" stroke="#FFFFFF" stroke-opacity=".2" stroke-width="1.6"/>
+      <path d="M430 590V306a158 158 0 0 0-316 0" fill="none" stroke="#6E4B2E" stroke-opacity=".35" stroke-width="2"/>
+      <rect x="398" y="360" width="12" height="112" rx="6" fill="#3A2A1D" opacity=".35"/>
+      <rect x="396" y="358" width="12" height="112" rx="6" fill="url(#hBronze)"/>
+      <rect x="380" y="370" width="26" height="10" rx="5" fill="url(#hBronze)"/>
+      <rect x="399" y="372" width="5" height="44" rx="2.5" fill="#FFFFFF" opacity=".22"/>
+      <circle cx="402" cy="450" r="4.2" fill="#3A2C20"/>
+      <rect x="104" y="590" width="336" height="9" rx="2" fill="#231A13"/>
+      <rect x="86" y="599" width="372" height="8" rx="4" fill="#C8B29A"/>
+      <ellipse cx="272" cy="611" rx="196" ry="12" fill="#3A2A1C" opacity=".25" filter="url(#hBlur)"/>
+      <ellipse cx="536" cy="652" rx="58" ry="9" fill="#3A2A1C" opacity=".28" filter="url(#hSoft)"/>
+      <path d="M498 654 506 578H562L570 654Z" fill="#B8795A"/>
+      <path d="M506 578C520 588 548 588 562 578" fill="none" stroke="#8E5A40" stroke-opacity=".45" stroke-width="2"/>
+      <rect x="497" y="566" width="74" height="16" rx="5" fill="#C78B69"/>
+      <rect x="502" y="570" width="64" height="4" rx="2" fill="#FFFFFF" opacity=".2"/>
+      <g fill="none" stroke="#7A6146" stroke-width="3" stroke-linecap="round">
+        <path d="M534 566C531 520 539 474 530 432"/>
+        <path d="M531 472C512 444 496 414 484 378"/>
+        <path d="M533 452C552 422 570 394 584 360"/>
+        <path d="M531 432C522 398 514 364 510 328"/>
+        <path d="M533 432C544 392 552 352 548 306"/>
+      </g>
+      <g fill="#8B9678">
+        <ellipse cx="480" cy="382" rx="7" ry="17" transform="rotate(-44 480 382)"/>
+        <ellipse cx="492" cy="406" rx="7" ry="17" transform="rotate(-52 492 406)"/>
+        <ellipse cx="505" cy="432" rx="7" ry="17" transform="rotate(-34 505 432)"/>
+        <ellipse cx="587" cy="364" rx="7" ry="17" transform="rotate(40 587 364)"/>
+        <ellipse cx="573" cy="393" rx="7" ry="17" transform="rotate(48 573 393)"/>
+        <ellipse cx="559" cy="420" rx="7" ry="17" transform="rotate(34 559 420)"/>
+        <ellipse cx="506" cy="332" rx="7" ry="17" transform="rotate(-20 506 332)"/>
+        <ellipse cx="519" cy="358" rx="7" ry="17" transform="rotate(-30 519 358)"/>
+        <ellipse cx="548" cy="312" rx="7" ry="17" transform="rotate(14 548 312)"/>
+        <ellipse cx="541" cy="345" rx="7" ry="17" transform="rotate(26 541 345)"/>
+      </g>
+      <g fill="#74815F">
+        <ellipse cx="494" cy="394" rx="7" ry="17" transform="rotate(22 494 394)"/>
+        <ellipse cx="566" cy="381" rx="7" ry="17" transform="rotate(-22 566 381)"/>
+        <ellipse cx="516" cy="344" rx="6.5" ry="15" transform="rotate(24 516 344)"/>
+        <ellipse cx="556" cy="358" rx="6.5" ry="15" transform="rotate(-16 556 358)"/>
+        <ellipse cx="534" cy="388" rx="7" ry="17" transform="rotate(-8 534 388)"/>
+        <ellipse cx="530" cy="454" rx="7" ry="16" transform="rotate(26 530 454)"/>
+        <ellipse cx="524" cy="486" rx="7" ry="16" transform="rotate(-26 524 486)"/>
+      </g>
+      <g fill="none" stroke="#FFF6E4" stroke-width="1.2" stroke-linecap="round" opacity=".35">
+        <path d="M480 382C477 374 477 366 478 358M506 332C503 322 502 314 504 304M548 312C549 302 551 294 554 288"/>
+      </g>
+      <path d="M330 600 600 586V660H404Z" fill="#FFE9CC" opacity=".22" filter="url(#hBlur)"/>
+      <rect width="600" height="660" fill="url(#hGlow)"/>
+    </svg>`;
+  }
+
+  function artChampan(u, label) {
+    return `<svg class="door-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}">
+      <defs>
+        <linearGradient id="${u}wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3EDE2"/><stop offset=".55" stop-color="#EBE0D1"/><stop offset="1" stop-color="#DFD0BE"/></linearGradient>
+        <linearGradient id="${u}floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDC6A6"/><stop offset="1" stop-color="#C2A582"/></linearGradient>
+        <linearGradient id="${u}leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4E7D5"/><stop offset=".5" stop-color="#EBD8BF"/><stop offset="1" stop-color="#DDC6A8"/></linearGradient>
+        <linearGradient id="${u}frame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EDE0CC"/><stop offset="1" stop-color="#D2BC9F"/></linearGradient>
+        <linearGradient id="${u}glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7E9"/><stop offset=".5" stop-color="#F2D4A9"/><stop offset="1" stop-color="#E3B57F"/></linearGradient>
+        <linearGradient id="${u}bronze" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6B387"/><stop offset=".5" stop-color="#B08A5E"/><stop offset="1" stop-color="#8C6A45"/></linearGradient>
+        <linearGradient id="${u}mirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2EEE7"/><stop offset=".5" stop-color="#DDD6CB"/><stop offset="1" stop-color="#C4BBB0"/></linearGradient>
+        <radialGradient id="${u}glow" cx=".5" cy=".25" r=".7"><stop offset="0" stop-color="#FFFAF0" stop-opacity=".95"/><stop offset="1" stop-color="#FFFAF0" stop-opacity="0"/></radialGradient>
+        <radialGradient id="${u}sun" cx=".1" cy=".08" r=".85"><stop offset="0" stop-color="#FFF8EC" stop-opacity=".8"/><stop offset=".5" stop-color="#FFF8EC" stop-opacity=".12"/><stop offset="1" stop-color="#FFF8EC" stop-opacity="0"/></radialGradient>
+        <filter id="${u}blur" x="-40%" y="-120%" width="180%" height="340%"><feGaussianBlur stdDeviation="9"/></filter>
+        <filter id="${u}soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+        <clipPath id="${u}glassClip"><rect x="278" y="90" width="44" height="344" rx="22"/></clipPath>
+      </defs>
+      <rect width="600" height="452" fill="url(#${u}wall)"/>
+      <rect x="28" y="66" width="148" height="298" rx="2" fill="none" stroke="#D7C8B6" stroke-width="2"/>
+      <rect x="36" y="74" width="132" height="282" rx="1" fill="none" stroke="#E6DAC9" stroke-width="1.4"/>
+      <rect x="552" y="66" width="40" height="298" rx="2" fill="none" stroke="#D7C8B6" stroke-width="2" opacity=".7"/>
+      <circle cx="500" cy="190" r="57" fill="none" stroke="#B58C5D" stroke-width="5"/>
+      <circle cx="500" cy="190" r="51" fill="url(#${u}mirror)"/>
+      <path d="M462 216A48 48 0 0 1 526 152" fill="none" stroke="#FFFFFF" stroke-opacity=".62" stroke-width="7" stroke-linecap="round"/>
+      <path d="M510 236A48 48 0 0 0 546 196" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+      <rect x="0" y="452" width="600" height="68" fill="url(#${u}floor)"/>
+      <path d="M36 520 100 452M150 520 190 452M300 520V452M460 520 422 452M590 520 544 452M0 478H600M0 503H600" fill="none" stroke="#8E6F4D" stroke-opacity=".28" stroke-width="1.2"/>
+      <rect x="0" y="438" width="600" height="14" fill="#F8F2E9"/>
+      <rect x="0" y="438" width="600" height="2" fill="#D9CBB8"/>
+      <ellipse cx="70" cy="470" rx="80" ry="14" fill="#6B5540" opacity=".2" filter="url(#${u}blur)"/>
+      <rect x="428" y="332" width="158" height="7" rx="3" fill="#B78F62"/>
+      <rect x="440" y="339" width="4" height="113" fill="#A87F53"/><rect x="570" y="339" width="4" height="113" fill="#A87F53"/>
+      <rect x="440" y="394" width="134" height="3.5" fill="#B78F62" opacity=".8"/>
+      <path d="M492 332c-3-17 0-32 12-36 12 4 15 19 12 36Z" fill="#E9DCC9"/>
+      <path d="M498 332c0-16 2-26 6-32M510 332c1-15 3-27 8-34" fill="none" stroke="#8A9A84" stroke-width="1.5" stroke-linecap="round"/>
+      <g fill="#93A08A">
+        <ellipse cx="488" cy="286" rx="7" ry="11" transform="rotate(-32 488 286)"/>
+        <ellipse cx="499" cy="272" rx="7" ry="11" transform="rotate(18 499 272)"/>
+        <ellipse cx="513" cy="282" rx="7" ry="11" transform="rotate(36 513 282)"/>
+        <ellipse cx="527" cy="270" rx="7" ry="11" transform="rotate(40 527 270)"/>
+        <ellipse cx="532" cy="294" rx="7" ry="11" transform="rotate(58 532 294)"/>
+      </g>
+      <g fill="#7E8C78">
+        <ellipse cx="480" cy="304" rx="6" ry="10" transform="rotate(-42 480 304)"/>
+        <ellipse cx="520" cy="304" rx="6" ry="10" transform="rotate(50 520 304)"/>
+        <ellipse cx="508" cy="260" rx="6" ry="10" transform="rotate(8 508 260)"/>
+      </g>
+      <ellipse cx="97" cy="456" rx="42" ry="9" fill="#6B5540" opacity=".24" filter="url(#${u}blur)"/>
+      <path d="M74 452C64 414 70 372 88 358H108C126 372 132 414 122 452Z" fill="#E4D3BC"/>
+      <path d="M88 358Q98 420 108 358" fill="none" stroke="#CDB89D" stroke-width="1.2"/>
+      <g fill="none" stroke="#A58B6C" stroke-width="1.6" stroke-linecap="round">
+        <path d="M97 358C96 320 92 286 84 252"/><path d="M99 358C104 314 112 286 122 258"/><path d="M98 358C100 320 104 292 106 264"/>
+      </g>
+      <g fill="#FCF8F2">
+        <ellipse cx="84" cy="248" rx="8" ry="12" transform="rotate(-22 84 248)"/>
+        <ellipse cx="122" cy="254" rx="7" ry="11" transform="rotate(20 122 254)"/>
+        <ellipse cx="106" cy="260" rx="7" ry="11"/>
+        <ellipse cx="92" cy="284" rx="5" ry="8" transform="rotate(-30 92 284)"/>
+        <ellipse cx="114" cy="280" rx="5" ry="8" transform="rotate(30 114 280)"/>
+      </g>
+      <g fill="#DCC7A9"><circle cx="84" cy="248" r="2.2"/><circle cx="122" cy="254" r="2"/><circle cx="106" cy="260" r="2.2"/></g>
+      <ellipse cx="300" cy="488" rx="154" ry="21" fill="#EADCC6" opacity=".75"/>
+      <ellipse cx="300" cy="488" rx="132" ry="15" fill="none" stroke="#D3BC9F" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 6"/>
+      <ellipse cx="304" cy="468" rx="146" ry="19" fill="#3A2A1C" opacity=".24" filter="url(#${u}blur)"/>
+      <rect x="212" y="48" width="176" height="404" rx="5" fill="url(#${u}frame)"/>
+      <rect x="212" y="48" width="176" height="404" rx="5" fill="none" stroke="#BFA88A"/>
+      <rect x="220" y="56" width="160" height="396" fill="#A98F72"/>
+      <rect x="222" y="58" width="156" height="394" fill="url(#${u}leaf)"/>
+      <rect x="232" y="68" width="136" height="374" rx="2" fill="none" stroke="#D2BC9F" stroke-width="1.2"/>
+      <rect x="240" y="68" width="10" height="374" fill="#FFFFFF" opacity=".18"/>
+      <rect x="350" y="68" width="14" height="374" fill="#FFFFFF" opacity=".1"/>
+      <g fill="none" stroke="#C6AE90" stroke-width="1" opacity=".35">
+        <path d="M238 80C242 170 234 270 240 446M346 80C342 180 348 280 344 446"/>
+      </g>
+      <rect x="274" y="86" width="52" height="352" rx="26" fill="#C3A47C"/>
+      <rect x="277.5" y="89.5" width="45" height="345" rx="22.5" fill="#8C6A45"/>
+      <g clip-path="url(#${u}glassClip)">
+        <rect x="278" y="90" width="44" height="344" fill="url(#${u}glass)"/>
+        <ellipse cx="300" cy="160" rx="34" ry="74" fill="url(#${u}glow)"/>
+        <g fill="none" stroke="#FFF8EA" stroke-width="1.4" opacity=".5">
+          <path d="M283 90V434M288 90V434M293 90V434M298 90V434M303 90V434M308 90V434M313 90V434M318 90V434"/>
+        </g>
+        <g fill="none" stroke="#B4855A" stroke-width="1.2" opacity=".2">
+          <path d="M285.1 90V434M290.1 90V434M295.1 90V434M300.1 90V434M305.1 90V434M310.1 90V434M315.1 90V434M320.1 90V434"/>
+        </g>
+        <path d="M272 330 318 150V200L272 380Z" fill="#FFFFFF" opacity=".14"/>
+      </g>
+      <rect x="274" y="86" width="52" height="352" rx="26" fill="none" stroke="#C3A47C" stroke-width="4.5"/>
+      <rect x="280" y="92" width="40" height="340" rx="20" fill="none" stroke="#7E5E3E" stroke-opacity=".45" stroke-width="1"/>
+      <rect x="352" y="252" width="12" height="88" rx="6" fill="#8A6B4A" opacity=".35"/>
+      <rect x="350" y="250" width="12" height="88" rx="6" fill="url(#${u}bronze)"/>
+      <rect x="330" y="262" width="26" height="10" rx="5" fill="url(#${u}bronze)"/>
+      <rect x="353" y="274" width="5" height="36" rx="2.5" fill="#FFFFFF" opacity=".22"/>
+      <circle cx="356" cy="360" r="5.5" fill="url(#${u}bronze)"/>
+      <rect x="230" y="442" width="140" height="3" fill="#8C6A45" opacity=".2"/>
+      <rect width="600" height="520" fill="url(#${u}sun)"/>
+    </svg>`;
+  }
+
+  function artOak(u, label) {
+    return `<svg class="door-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}">
+      <defs>
+        <linearGradient id="${u}wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFE8DC"/><stop offset=".55" stop-color="#E3D9CA"/><stop offset="1" stop-color="#CFC1AE"/></linearGradient>
+        <linearGradient id="${u}floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B58C60"/><stop offset="1" stop-color="#936D47"/></linearGradient>
+        <linearGradient id="${u}leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C2925E"/><stop offset=".5" stop-color="#AE7E4D"/><stop offset="1" stop-color="#94663D"/></linearGradient>
+        <linearGradient id="${u}frame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B98857"/><stop offset="1" stop-color="#8C6138"/></linearGradient>
+        <linearGradient id="${u}glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF3E7"/><stop offset=".55" stop-color="#EFE1CD"/><stop offset="1" stop-color="#DDC7A9"/></linearGradient>
+        <linearGradient id="${u}bronze" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D8B98D"/><stop offset=".5" stop-color="#AE885C"/><stop offset="1" stop-color="#886642"/></linearGradient>
+        <radialGradient id="${u}glow" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#FFFAF0" stop-opacity=".95"/><stop offset="1" stop-color="#FFFAF0" stop-opacity="0"/></radialGradient>
+        <radialGradient id="${u}sun" cx=".08" cy=".1" r=".85"><stop offset="0" stop-color="#FFF8EC" stop-opacity=".75"/><stop offset=".5" stop-color="#FFF8EC" stop-opacity=".12"/><stop offset="1" stop-color="#FFF8EC" stop-opacity="0"/></radialGradient>
+        <filter id="${u}blur" x="-40%" y="-120%" width="180%" height="340%"><feGaussianBlur stdDeviation="9"/></filter>
+        <filter id="${u}soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+        <clipPath id="${u}glassClip"><path d="M256 306V138a44 44 0 0 1 88 0v168Z"/></clipPath>
+      </defs>
+      <rect width="600" height="452" fill="url(#${u}wall)"/>
+      <ellipse cx="80" cy="140" rx="190" ry="150" fill="#FFFAF0" opacity=".42" filter="url(#${u}soft)"/>
+      <rect x="0" y="452" width="600" height="68" fill="url(#${u}floor)"/>
+      <path d="M28 520 94 452M160 520 200 452M470 520 438 452M590 520 552 452M0 484H600M0 506H600" fill="none" stroke="#7E5B37" stroke-opacity=".3" stroke-width="1.2"/>
+      <rect x="0" y="438" width="600" height="14" fill="#EDE3D5"/>
+      <rect x="0" y="438" width="600" height="2" fill="#CDBBA6"/>
+      <g stroke="#B08A62" stroke-width="9" stroke-linecap="round" fill="none"><path d="M72 452 112 112"/><path d="M134 452 156 112"/></g>
+      <g stroke="#C9A67E" stroke-width="4" stroke-linecap="round" fill="none"><path d="M82 380H138M90 316H143M99 252H148M108 188H152"/></g>
+      <path d="M97 252H151C157 286 154 312 148 330H110C98 306 94 280 97 252Z" fill="#EADCC8"/>
+      <path d="M114 252C112 280 114 308 120 330M132 252C134 282 132 310 128 330" fill="none" stroke="#D3C1A8" stroke-width="1.4"/>
+      <ellipse cx="540" cy="456" rx="58" ry="10" fill="#6B5540" opacity=".25" filter="url(#${u}blur)"/>
+      <path d="M486 452 494 392H552L560 452Z" fill="#B8795A"/>
+      <rect x="488" y="380" width="70" height="14" rx="5" fill="#C68A68"/>
+      <g fill="none" stroke="#6F7B5E" stroke-width="2.4" stroke-linecap="round">
+        <path d="M523 382C520 330 508 270 486 214"/>
+        <path d="M524 382C527 320 543 262 562 222"/>
+        <path d="M523 382C523 324 522 264 524 196"/>
+        <path d="M524 356C538 336 550 316 558 292"/>
+      </g>
+      <g fill="#7E8C6E">
+        <ellipse cx="488" cy="222" rx="6" ry="15" transform="rotate(-32 488 222)"/>
+        <ellipse cx="500" cy="250" rx="6" ry="15" transform="rotate(-40 500 250)"/>
+        <ellipse cx="506" cy="278" rx="6" ry="15" transform="rotate(-22 506 278)"/>
+        <ellipse cx="512" cy="306" rx="6" ry="15" transform="rotate(-30 512 306)"/>
+        <ellipse cx="492" cy="242" rx="6" ry="15" transform="rotate(24 492 242)"/>
+        <ellipse cx="498" cy="272" rx="6" ry="15" transform="rotate(28 498 272)"/>
+        <ellipse cx="560" cy="230" rx="6" ry="15" transform="rotate(34 560 230)"/>
+        <ellipse cx="548" cy="256" rx="6" ry="15" transform="rotate(30 548 256)"/>
+        <ellipse cx="540" cy="282" rx="6" ry="15" transform="rotate(22 540 282)"/>
+        <ellipse cx="570" cy="252" rx="6" ry="15" transform="rotate(-18 570 252)"/>
+        <ellipse cx="554" cy="278" rx="6" ry="15" transform="rotate(-24 554 278)"/>
+        <ellipse cx="528" cy="204" rx="6" ry="15" transform="rotate(-8 528 204)"/>
+        <ellipse cx="518" cy="232" rx="6" ry="15" transform="rotate(-20 518 232)"/>
+        <ellipse cx="524" cy="262" rx="6" ry="15" transform="rotate(-26 524 262)"/>
+        <ellipse cx="528" cy="294" rx="6" ry="15" transform="rotate(-34 528 294)"/>
+      </g>
+      <g fill="#93A083">
+        <ellipse cx="482" cy="236" rx="5" ry="13" transform="rotate(-48 482 236)"/>
+        <ellipse cx="566" cy="242" rx="5" ry="13" transform="rotate(50 566 242)"/>
+        <ellipse cx="542" cy="306" rx="5" ry="13" transform="rotate(36 542 306)"/>
+        <ellipse cx="520" cy="180" rx="5" ry="13" transform="rotate(-4 520 180)"/>
+        <ellipse cx="534" cy="220" rx="5" ry="13" transform="rotate(10 534 220)"/>
+        <ellipse cx="514" cy="336" rx="5" ry="13" transform="rotate(-42 514 336)"/>
+        <ellipse cx="566" cy="306" rx="5" ry="13" transform="rotate(-8 566 306)"/>
+      </g>
+      <ellipse cx="300" cy="490" rx="176" ry="21" fill="#DCC9AE" opacity=".64"/>
+      <ellipse cx="300" cy="490" rx="152" ry="15" fill="none" stroke="#BFA783" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="2 7"/>
+      <ellipse cx="304" cy="468" rx="146" ry="19" fill="#3A2A1C" opacity=".26" filter="url(#${u}blur)"/>
+      <rect x="212" y="48" width="176" height="404" rx="4" fill="url(#${u}frame)"/>
+      <rect x="212" y="48" width="176" height="404" rx="4" fill="none" stroke="#7B5530" stroke-opacity=".55"/>
+      <rect x="220" y="56" width="160" height="396" fill="#5E4126"/>
+      <rect x="222" y="58" width="156" height="394" fill="url(#${u}leaf)"/>
+      <g fill="none" stroke="#6E4A29" stroke-width="1.2" opacity=".25">
+        <path d="M232 62C238 170 226 290 234 448M246 62C252 180 240 300 250 448M338 70C332 180 342 300 334 448M364 66C370 180 362 300 370 448M374 70C378 190 372 320 376 448"/>
+      </g>
+      <rect x="222" y="58" width="156" height="394" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>
+      <rect x="250" y="80" width="100" height="350" fill="none" stroke="#7C5732" stroke-opacity=".45"/>
+      <path d="M256 306V138a44 44 0 0 1 88 0v168Z" fill="url(#${u}glass)"/>
+      <g clip-path="url(#${u}glassClip)">
+        <ellipse cx="300" cy="190" rx="40" ry="80" fill="url(#${u}glow)"/>
+        <path d="M256 306V138a44 44 0 0 1 88 0v168Z" fill="url(#${u}glass)"/>
+        <g fill="none" stroke="#B08A5C" stroke-width="3" opacity=".8">
+          <path d="M246 230 310 166M246 262 322 186M246 294 322 218M262 318 322 258M294 318 322 290M262 214 330 146M280 196 342 134"/>
+          <path d="M246 166 282 130M246 198 314 130M262 214 342 134M278 230 342 166M294 246 342 198M310 262 342 230M262 306 342 226M278 306 342 242M294 306 342 258M310 306 342 274M326 306 342 290"/>
+        </g>
+        <path d="M300 150 264 250V196L300 96Z" fill="#FFFFFF" opacity=".22"/>
+      </g>
+      <path d="M256 306V138a44 44 0 0 1 88 0v168" fill="none" stroke="#B88F5F" stroke-width="5"/>
+      <path d="M256 306V138a44 44 0 0 1 88 0v168" fill="none" stroke="#5E4126" stroke-opacity=".35" stroke-width="1.2"/>
+      <rect x="262" y="304" width="76" height="3" fill="#7C5732" opacity=".55"/>
+      <rect x="250" y="330" width="100" height="98" rx="3" fill="none" stroke="#7C5732" stroke-opacity=".55" stroke-width="2"/>
+      <rect x="256" y="336" width="88" height="86" rx="2" fill="none" stroke="#E4C7A4" stroke-opacity=".32"/>
+      <rect x="346" y="222" width="12" height="88" rx="6" fill="#2E1F12" opacity=".4" transform="translate(4 4)"/>
+      <rect x="346" y="222" width="12" height="88" rx="6" fill="url(#${u}bronze)"/>
+      <rect x="348" y="232" width="5" height="38" rx="2.5" fill="#FFFFFF" opacity=".22"/>
+      <circle cx="352" cy="330" r="6" fill="url(#${u}bronze)"/>
+      <circle cx="352" cy="330" r="2.2" fill="#3B2A1A"/>
+      <rect width="600" height="520" fill="url(#${u}sun)"/>
+    </svg>`;
+  }
+
+  function artMilano(u, label) {
+    return `<svg class="door-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}">
+      <defs>
+        <linearGradient id="${u}wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2ECE3"/><stop offset=".55" stop-color="#EAE1D5"/><stop offset="1" stop-color="#DDD1C1"/></linearGradient>
+        <linearGradient id="${u}floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C5838"/><stop offset="1" stop-color="#5C3F26"/></linearGradient>
+        <linearGradient id="${u}leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCF8F1"/><stop offset=".55" stop-color="#F4EDE2"/><stop offset="1" stop-color="#E8DDCD"/></linearGradient>
+        <linearGradient id="${u}frame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7F2EA"/><stop offset="1" stop-color="#DDD2C3"/></linearGradient>
+        <linearGradient id="${u}gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E0BD8B"/><stop offset=".5" stop-color="#B68F5F"/><stop offset="1" stop-color="#8C6A42"/></linearGradient>
+        <radialGradient id="${u}sconceGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE4B5" stop-opacity=".7"/><stop offset="1" stop-color="#FFE4B5" stop-opacity="0"/></radialGradient>
+        <radialGradient id="${u}sun" cx=".08" cy=".08" r=".85"><stop offset="0" stop-color="#FFF9EF" stop-opacity=".8"/><stop offset=".5" stop-color="#FFF9EF" stop-opacity=".12"/><stop offset="1" stop-color="#FFF9EF" stop-opacity="0"/></radialGradient>
+        <filter id="${u}blur" x="-40%" y="-120%" width="180%" height="340%"><feGaussianBlur stdDeviation="9"/></filter>
+        <filter id="${u}soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+      </defs>
+      <rect width="600" height="452" fill="url(#${u}wall)"/>
+      <rect x="36" y="64" width="140" height="212" fill="none" stroke="#D8CDBF" stroke-width="2"/>
+      <rect x="44" y="72" width="124" height="196" fill="none" stroke="#E8DFD3" stroke-width="1.4"/>
+      <rect x="424" y="64" width="140" height="212" fill="none" stroke="#D8CDBF" stroke-width="2"/>
+      <rect x="432" y="72" width="124" height="196" fill="none" stroke="#E8DFD3" stroke-width="1.4"/>
+      <rect x="0" y="300" width="600" height="152" fill="#E9E1D5"/>
+      <rect x="0" y="296" width="600" height="8" fill="#F5EFE6"/>
+      <rect x="0" y="304" width="600" height="3" fill="#CFC2B2" opacity=".7"/>
+      <rect x="36" y="326" width="140" height="98" fill="#E3D9CB" stroke="#D2C5B3" stroke-width="2"/>
+      <rect x="43" y="333" width="126" height="84" fill="none" stroke="#EFE7DB" stroke-width="1.4"/>
+      <rect x="424" y="326" width="140" height="98" fill="#E3D9CB" stroke="#D2C5B3" stroke-width="2"/>
+      <rect x="431" y="333" width="126" height="84" fill="none" stroke="#EFE7DB" stroke-width="1.4"/>
+      <rect x="0" y="452" width="600" height="68" fill="url(#${u}floor)"/>
+      <path d="M30 520 92 452M156 520 196 452M446 520 416 452M566 520 530 452M0 486H600" fill="none" stroke="#3E2A18" stroke-opacity=".35" stroke-width="1.2"/>
+      <rect x="0" y="440" width="600" height="12" fill="#F7F2EA"/>
+      <rect x="0" y="440" width="600" height="2" fill="#D3C6B4"/>
+      <circle cx="500" cy="184" r="48" fill="url(#${u}sconceGlow)"/>
+      <rect x="488" y="212" width="24" height="10" rx="4" fill="url(#${u}gold)"/>
+      <rect x="497" y="206" width="6" height="8" rx="2" fill="#A9855A"/>
+      <circle cx="500" cy="184" r="22" fill="#F8E8CF"/>
+      <circle cx="500" cy="184" r="22" fill="none" stroke="#C9A26F" stroke-width="2.5"/>
+      <path d="M488 172Q500 160 512 172" fill="none" stroke="#FFFFFF" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+      <rect x="78" y="438" width="64" height="14" fill="#EFE8DD"/>
+      <rect x="90" y="330" width="40" height="108" fill="#F4EFE7"/>
+      <g fill="none" stroke="#DDD2C4" stroke-width="1"><path d="M97 338V430M104 338V430M111 338V430M118 338V430M125 338V430"/></g>
+      <rect x="82" y="318" width="56" height="12" rx="2" fill="#EFE8DD"/>
+      <path d="M100 318c-6-14-2-30 10-34 12 4 16 20 10 34Z" fill="#DFD3C1"/>
+      <g fill="none" stroke="#8A9A84" stroke-width="1.8" stroke-linecap="round">
+        <path d="M110 286C108 270 102 258 97 246"/><path d="M111 286C113 266 118 256 123 242"/><path d="M110 286C110 266 110 252 110 236"/>
+      </g>
+      <g fill="#FFFDF8">
+        <ellipse cx="97" cy="243" rx="10" ry="8.5" transform="rotate(-24 97 243)"/>
+        <ellipse cx="123" cy="240" rx="9" ry="8" transform="rotate(22 123 240)"/>
+        <ellipse cx="110" cy="233" rx="9" ry="8.5"/>
+        <ellipse cx="105" cy="258" rx="5.5" ry="4.5" transform="rotate(-20 105 258)"/>
+        <ellipse cx="118" cy="252" rx="5" ry="4.2" transform="rotate(28 118 252)"/>
+      </g>
+      <g fill="#F1E4D1">
+        <ellipse cx="98" cy="245" rx="5" ry="4" transform="rotate(-24 98 245)"/>
+        <ellipse cx="123" cy="241" rx="4.4" ry="3.8" transform="rotate(22 123 241)"/>
+        <ellipse cx="110" cy="234" rx="4.6" ry="4" transform="rotate(12 110 234)"/>
+      </g>
+      <g fill="#E2CDB1"><circle cx="97" cy="244" r="1.8"/><circle cx="122" cy="240" r="1.6"/><circle cx="110" cy="234" r="1.7"/></g>
+      <ellipse cx="302" cy="468" rx="150" ry="19" fill="#241810" opacity=".3" filter="url(#${u}blur)"/>
+      <rect x="212" y="48" width="176" height="404" rx="5" fill="url(#${u}frame)"/>
+      <rect x="212" y="48" width="176" height="404" rx="5" fill="none" stroke="#C5B6A2"/>
+      <rect x="220" y="56" width="160" height="396" fill="#B9A78F"/>
+      <rect x="222" y="58" width="156" height="394" fill="url(#${u}leaf)"/>
+      <rect x="222" y="58" width="156" height="394" fill="none" stroke="#FFFFFF" stroke-opacity=".5"/>
+      <rect x="240" y="84" width="120" height="188" rx="2" fill="none" stroke="#D7C8B5" stroke-width="6"/>
+      <rect x="247" y="91" width="106" height="174" rx="1" fill="none" stroke="#FFFCF6" stroke-width="1.6"/>
+      <path d="M266 256V162a34 34 0 0 1 68 0v94Z" fill="#F6F0E7" stroke="#D3C4B1" stroke-width="4"/>
+      <path d="M272 252V163a28 28 0 0 1 56 0v89Z" fill="none" stroke="#FFFCF7" stroke-width="1.4"/>
+      <rect x="240" y="300" width="120" height="128" rx="2" fill="none" stroke="#D7C8B5" stroke-width="6"/>
+      <rect x="247" y="307" width="106" height="114" rx="1" fill="none" stroke="#FFFCF6" stroke-width="1.6"/>
+      <rect x="259" y="319" width="82" height="90" rx="1" fill="none" stroke="#E1D5C5" stroke-width="1.4"/>
+      <g fill="none" stroke="#CBBBA7" stroke-opacity=".55" stroke-width="1.2">
+        <path d="M240 272h120M240 428h120M360 84V272M360 300V428M247 91v174M247 307v114"/>
+      </g>
+      <g fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1">
+        <path d="M244 88v180M244 304v120M244 88h112M244 304h112"/>
+      </g>
+      <path d="M266 252V176" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1.4"/>
+      <rect x="336" y="262" width="30" height="8" rx="4" fill="#6E5437" opacity=".3"/>
+      <circle cx="362" cy="262" r="9" fill="url(#${u}gold)"/>
+      <rect x="336" y="254" width="30" height="8" rx="4" fill="url(#${u}gold)"/>
+      <rect x="338" y="255" width="17" height="2.4" rx="1.2" fill="#FFFFFF" opacity=".35"/>
+      <circle cx="362" cy="294" r="4.2" fill="#8C6A3F"/>
+      <rect x="361" y="294" width="2.2" height="7" rx="1" fill="#8C6A3F"/>
+      <rect width="600" height="520" fill="url(#${u}sun)"/>
+    </svg>`;
+  }
+
+  function artVogue(u, label) {
+    return `<svg class="door-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}">
+      <defs>
+        <linearGradient id="${u}wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3EFE9"/><stop offset=".55" stop-color="#E9E2D7"/><stop offset="1" stop-color="#D9CFC2"/></linearGradient>
+        <linearGradient id="${u}floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9D0C4"/><stop offset="1" stop-color="#C1B6A8"/></linearGradient>
+        <linearGradient id="${u}leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A3836"/><stop offset=".5" stop-color="#2A2927"/><stop offset="1" stop-color="#1C1B1A"/></linearGradient>
+        <linearGradient id="${u}glass" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#EDF1EE"/><stop offset=".45" stop-color="#CCD4D2"/><stop offset="1" stop-color="#A9B3B3"/></linearGradient>
+        <linearGradient id="${u}bronze" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDBB8E"/><stop offset=".5" stop-color="#B3875A"/><stop offset="1" stop-color="#87633F"/></linearGradient>
+        <linearGradient id="${u}mirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EDF0EC"/><stop offset=".5" stop-color="#D2D8D3"/><stop offset="1" stop-color="#B8C0BA"/></linearGradient>
+        <radialGradient id="${u}sun" cx=".84" cy=".06" r=".85"><stop offset="0" stop-color="#FFF8EC" stop-opacity=".85"/><stop offset=".5" stop-color="#FFF8EC" stop-opacity=".16"/><stop offset="1" stop-color="#FFF8EC" stop-opacity="0"/></radialGradient>
+        <filter id="${u}blur" x="-40%" y="-120%" width="180%" height="340%"><feGaussianBlur stdDeviation="9"/></filter>
+        <clipPath id="${u}glassClip"><rect x="250" y="84" width="100" height="338" rx="12"/></clipPath>
+      </defs>
+      <rect width="600" height="452" fill="url(#${u}wall)"/>
+      <rect x="26" y="70" width="2" height="330" fill="#D2C6B7" opacity=".5"/>
+      <circle cx="122" cy="226" r="66" fill="#2B2723" opacity=".2" filter="url(#${u}blur)"/>
+      <circle cx="110" cy="214" r="66" fill="none" stroke="#B58C5D" stroke-width="5"/>
+      <circle cx="110" cy="214" r="60" fill="url(#${u}mirror)"/>
+      <path d="M62 248A60 60 0 0 1 140 160" fill="none" stroke="#FFFFFF" stroke-opacity=".58" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="132" cy="242" rx="32" ry="19" fill="#FFFFFF" opacity=".16" transform="rotate(-28 132 242)"/>
+      <path d="M158 244A60 60 0 0 0 170 214" fill="none" stroke="#6F7772" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+      <rect x="0" y="452" width="600" height="68" fill="url(#${u}floor)"/>
+      <path d="M26 520 92 452M170 520 206 452M452 520 424 452M580 520 548 452M0 486H600" fill="none" stroke="#8C8174" stroke-opacity=".35" stroke-width="1.2"/>
+      <rect x="0" y="440" width="600" height="12" fill="#F3ECE3"/>
+      <rect x="0" y="440" width="600" height="2" fill="#CFC2B2"/>
+      <ellipse cx="300" cy="492" rx="170" ry="21" fill="#FFF9EE" opacity=".28"/>
+      <ellipse cx="522" cy="456" rx="54" ry="10" fill="#5C4B3B" opacity=".24" filter="url(#${u}blur)"/>
+      <path d="M500 452c-7-28-7-58 1-82h38c8 24 8 54 1 82Z" fill="#2C2A28"/>
+      <rect x="498" y="364" width="64" height="9" rx="4" fill="#3A3734"/>
+      <g fill="none" stroke="#9C8867" stroke-width="1.8" stroke-linecap="round">
+        <path d="M518 364C512 330 498 300 478 280"/><path d="M522 364C522 328 528 298 540 264"/><path d="M528 364C536 332 552 306 566 286"/><path d="M530 364C536 336 542 310 534 280"/><path d="M514 364C506 340 496 320 486 310"/>
+      </g>
+      <g fill="#E7D6BE">
+        <ellipse cx="478" cy="278" rx="8" ry="23" transform="rotate(-28 478 278)"/>
+        <ellipse cx="470" cy="262" rx="5" ry="16" transform="rotate(-16 470 262)"/>
+        <ellipse cx="488" cy="264" rx="5" ry="16" transform="rotate(-40 488 264)"/>
+        <ellipse cx="540" cy="262" rx="8" ry="24" transform="rotate(12 540 262)"/>
+        <ellipse cx="530" cy="248" rx="5" ry="16" transform="rotate(22 530 248)"/>
+        <ellipse cx="550" cy="248" rx="5" ry="16" transform="rotate(2 550 248)"/>
+        <ellipse cx="568" cy="284" rx="8" ry="23" transform="rotate(38 568 284)"/>
+        <ellipse cx="578" cy="270" rx="5" ry="16" transform="rotate(52 578 270)"/>
+        <ellipse cx="556" cy="266" rx="5" ry="16" transform="rotate(26 556 266)"/>
+        <ellipse cx="534" cy="280" rx="7" ry="21" transform="rotate(4 534 280)"/>
+        <ellipse cx="486" cy="308" rx="7" ry="20" transform="rotate(-54 486 308)"/>
+      </g>
+      <g fill="#F2E7D6">
+        <ellipse cx="478" cy="270" rx="4" ry="12" transform="rotate(-28 478 270)"/>
+        <ellipse cx="541" cy="252" rx="4" ry="12" transform="rotate(12 541 252)"/>
+        <ellipse cx="568" cy="276" rx="4" ry="12" transform="rotate(38 568 276)"/>
+        <ellipse cx="534" cy="274" rx="4" ry="11" transform="rotate(4 534 274)"/>
+      </g>
+      <ellipse cx="303" cy="468" rx="148" ry="19" fill="#241B14" opacity=".28" filter="url(#${u}blur)"/>
+      <rect x="212" y="48" width="176" height="404" rx="4" fill="#1B1A19"/>
+      <rect x="212" y="48" width="176" height="404" rx="4" fill="none" stroke="#4D4945" stroke-opacity=".6"/>
+      <rect x="220" y="56" width="160" height="396" fill="#0E0E0D"/>
+      <rect x="222" y="58" width="156" height="394" fill="url(#${u}leaf)"/>
+      <rect x="222" y="58" width="156" height="394" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>
+      <rect x="234" y="58" width="3" height="394" fill="url(#${u}bronze)" opacity=".92"/>
+      <rect x="244" y="80" width="112" height="346" fill="none" stroke="#4A4642" stroke-opacity=".65"/>
+      <rect x="250" y="84" width="100" height="338" rx="12" fill="url(#${u}glass)"/>
+      <g clip-path="url(#${u}glassClip)">
+        <rect x="250" y="84" width="100" height="338" fill="url(#${u}glass)"/>
+        <ellipse cx="280" cy="150" rx="46" ry="90" fill="#FFFFFF" opacity=".28"/>
+        <g fill="#FFFFFF" opacity=".24">
+          <rect x="252" y="84" width="4" height="338"/><rect x="263.5" y="84" width="4" height="338"/><rect x="275" y="84" width="4" height="338"/><rect x="286.5" y="84" width="4" height="338"/><rect x="298" y="84" width="4" height="338"/><rect x="309.5" y="84" width="4" height="338"/><rect x="321" y="84" width="4" height="338"/><rect x="332.5" y="84" width="4" height="338"/><rect x="344" y="84" width="4" height="338"/>
+        </g>
+        <g fill="#23272A" opacity=".18">
+          <rect x="257.7" y="84" width="3" height="338"/><rect x="269.2" y="84" width="3" height="338"/><rect x="280.7" y="84" width="3" height="338"/><rect x="292.2" y="84" width="3" height="338"/><rect x="303.7" y="84" width="3" height="338"/><rect x="315.2" y="84" width="3" height="338"/><rect x="326.7" y="84" width="3" height="338"/><rect x="338.2" y="84" width="3" height="338"/>
+        </g>
+        <path d="M236 380 322 116V170L236 448Z" fill="#FFFFFF" opacity=".16"/>
+        <path d="M250 422H350V450H250Z" fill="#5E6567" opacity=".18"/>
+      </g>
+      <rect x="250" y="84" width="100" height="338" rx="12" fill="none" stroke="#B08A5E" stroke-width="3"/>
+      <rect x="254" y="88" width="92" height="330" rx="9" fill="none" stroke="#151413" stroke-opacity=".55" stroke-width="1.2"/>
+      <rect x="218" y="116" width="7" height="16" rx="2" fill="url(#${u}bronze)"/><rect x="218" y="380" width="7" height="16" rx="2" fill="url(#${u}bronze)"/>
+      <rect x="360" y="220" width="13" height="6" rx="3" fill="url(#${u}bronze)"/>
+      <rect x="360" y="298" width="13" height="6" rx="3" fill="url(#${u}bronze)"/>
+      <rect x="354" y="212" width="11" height="100" rx="5.5" fill="#161513" opacity=".45" transform="translate(3 3)"/>
+      <rect x="354" y="212" width="11" height="100" rx="5.5" fill="url(#${u}bronze)"/>
+      <rect x="357" y="226" width="4" height="42" rx="2" fill="#FFFFFF" opacity=".24"/>
+      <rect width="600" height="520" fill="url(#${u}sun)"/>
+    </svg>`;
+  }
+
+  function artGeneric(u, label) {
+    return `<svg class="door-art" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}">
+      <defs>
+        <linearGradient id="${u}wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2EBE1"/><stop offset=".6" stop-color="#E5DACA"/><stop offset="1" stop-color="#D5C5B1"/></linearGradient>
+        <linearGradient id="${u}floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDBBA3"/><stop offset="1" stop-color="#AF977D"/></linearGradient>
+        <linearGradient id="${u}leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F0E6"/><stop offset=".55" stop-color="#EADFCF"/><stop offset="1" stop-color="#D9C9B4"/></linearGradient>
+        <linearGradient id="${u}glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#E8C9A3"/></linearGradient>
+        <radialGradient id="${u}sun" cx=".16" cy=".1" r=".82"><stop offset="0" stop-color="#FFF8EC" stop-opacity=".8"/><stop offset=".5" stop-color="#FFF8EC" stop-opacity=".16"/><stop offset="1" stop-color="#FFF8EC" stop-opacity="0"/></radialGradient>
+        <filter id="${u}blur" x="-40%" y="-120%" width="180%" height="340%"><feGaussianBlur stdDeviation="9"/></filter>
+        <clipPath id="${u}glassClip"><rect x="278" y="92" width="44" height="332" rx="22"/></clipPath>
+      </defs>
+      <rect width="600" height="452" fill="url(#${u}wall)"/>
+      <rect x="28" y="62" width="150" height="310" fill="none" stroke="#D4C6B4" stroke-width="2"/>
+      <rect x="422" y="62" width="150" height="310" fill="none" stroke="#D4C6B4" stroke-width="2"/>
+      <rect x="0" y="452" width="600" height="68" fill="url(#${u}floor)"/>
+      <path d="M36 520 100 452M166 520 202 452M446 520 418 452M570 520 536 452M0 486H600" fill="none" stroke="#826549" stroke-opacity=".3" stroke-width="1.2"/>
+      <rect x="0" y="440" width="600" height="12" fill="#F1E8DC"/>
+      <rect x="0" y="440" width="600" height="2" fill="#CFC0AC"/>
+      <ellipse cx="303" cy="468" rx="140" ry="18" fill="#3A2A1C" opacity=".22" filter="url(#${u}blur)"/>
+      <rect x="212" y="48" width="176" height="404" rx="5" fill="#D6C4AE"/>
+      <rect x="220" y="56" width="160" height="396" fill="#B4A18A"/>
+      <rect x="222" y="58" width="156" height="394" fill="url(#${u}leaf)"/>
+      <rect x="232" y="68" width="136" height="374" rx="2" fill="none" stroke="#CDBCA5" stroke-width="1.2"/>
+      <rect x="274" y="88" width="52" height="340" rx="26" fill="#C9B295"/>
+      <g clip-path="url(#${u}glassClip)">
+        <rect x="278" y="92" width="44" height="332" fill="url(#${u}glass)"/>
+        <path d="M278 300 322 140V200L278 360Z" fill="#FFFFFF" opacity=".25"/>
+      </g>
+      <rect x="278" y="92" width="44" height="332" rx="22" fill="none" stroke="#FFF8EC" stroke-opacity=".6" stroke-width="2"/>
+      <circle cx="360" cy="262" r="6" fill="#A8855E"/>
+      <text x="300" y="486" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.4" fill="#8B7D6B">ФОТО СКОРО</text>
+      <rect width="600" height="520" fill="url(#${u}sun)"/>
+    </svg>`;
+  }
+
+  const ART = { nord: artNord, champan: artChampan, oak: artOak, loft: artLoft, milano: artMilano, vogue: artVogue, generic: artGeneric };
+
+  /* ================= Состояние и данные ================= */
+
+  let state = { rev: 0, avitoUrl: FALLBACK_AVITO, doors: [] };
+  let filter = 'all';
+  let query = '';
+
+  function normalizeState(raw) {
+    const source = raw && typeof raw === 'object' ? raw : {};
+    const out = { rev: Number(source.rev) || 0, avitoUrl: cleanUrl(source.avitoUrl) || FALLBACK_AVITO, doors: [] };
+    const taken = Object.create(null);
+    const list = Array.isArray(source.doors) ? source.doors : [];
+    list.forEach((item, index) => {
+      if (!item || typeof item !== 'object') return;
+      const name = typeof item.name === 'string' ? item.name.trim().slice(0, 90) : '';
+      if (!name) return;
+      const category = item.category === 'entrance' ? 'entrance' : 'interior';
+      const price = Math.max(0, Math.round(Number(item.price) || 0));
+      const badges = Array.isArray(item.badges)
+        ? Array.from(new Set(item.badges.filter((b) => b === 'stock' || b === 'hit')))
+        : [];
+      const specs = Array.isArray(item.specs)
+        ? item.specs.filter((s) => typeof s === 'string' && s.trim()).map((s) => s.trim().slice(0, 160)).slice(0, 14)
+        : [];
+      const photo = (typeof item.photo === 'string' && /^data:image\/(jpeg|png|webp);base64,/i.test(item.photo)) ? item.photo : null;
+      const art = (typeof item.art === 'string' && ART_KEYS.indexOf(item.art) !== -1) ? item.art : 'generic';
+      let id = String(item.id == null ? '' : item.id).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 48);
+      if (!id || taken[id]) id = 'd' + Date.now().toString(36) + '-' + index;
+      taken[id] = true;
+      out.doors.push({
+        id: id, name: name, category: category, price: price, badges: badges, specs: specs,
+        art: art, photo: photo, avitoUrl: cleanUrl(item.avitoUrl)
+      });
+    });
+    return out;
+  }
+
+  function loadState() {
+    let embeddedRaw = null;
+    try {
+      embeddedRaw = JSON.parse(document.getElementById('site-data').textContent);
+    } catch (e) { embeddedRaw = null; }
+    const base = normalizeState(embeddedRaw || { rev: 0, avitoUrl: FALLBACK_AVITO, doors: [] });
+    let stored = null;
+    try {
+      const saved = window.localStorage.getItem(LS_KEY);
+      if (saved) stored = normalizeState(JSON.parse(saved));
+    } catch (e) { stored = null; }
+    state = (stored && stored.rev > base.rev) ? stored : base;
+  }
+
+  function commitState() {
+    state.rev = Date.now();
+    try {
+      window.localStorage.setItem(LS_KEY, JSON.stringify(state));
+    } catch (e) {
+      showToast('Не удалось сохранить копию в браузере. Скачайте сайт сразу после изменений.', 4400);
+    }
+  }
+
+  function normText(value) {
+    return String(value == null ? '' : value).toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ').trim();
+  }
+
+  /* ================= Отрисовка каталога ================= */
+
+  function visualHTML(door, place) {
+    const name = esc(door.name);
+    if (door.photo) {
+      return '<img src="' + esc(door.photo) + '" alt="' + name + '" loading="' + (place === 'card' ? 'lazy' : 'eager') + '" decoding="async">';
+    }
+    const paint = ART[door.art] || ART.generic;
+    return paint(uid(place === 'card' ? 'c' : 'm'), name);
+  }
+
+  function badgeHTML(door) {
+    let html = '';
+    if (door.badges.indexOf('stock') !== -1) html += '<span class="badge badge--stock">В наличии</span>';
+    if (door.badges.indexOf('hit') !== -1) html += '<span class="badge badge--hit">' + icon('star') + 'Хит продаж</span>';
+    return html;
+  }
+
+  function renderHero() {
+    const mount = document.getElementById('heroArtMount');
+    if (mount) mount.innerHTML = heroArt();
+  }
+
+  function renderFilters() {
+    const buttons = document.querySelectorAll('#filters [data-filter]');
+    buttons.forEach((btn) => {
+      const f = btn.getAttribute('data-filter');
+      let count = 0;
+      if (f === 'all') count = state.doors.length;
+      else if (f === 'hit') count = state.doors.filter((d) => d.badges.indexOf('hit') !== -1).length;
+      else count = state.doors.filter((d) => d.category === f).length;
+      const badge = btn.querySelector('[data-count]');
+      if (badge) badge.textContent = String(count);
+      btn.setAttribute('aria-pressed', f === filter ? 'true' : 'false');
+    });
+  }
+
+  function doorCardHTML(door) {
+    let chips = door.specs.slice(0, 2).map((s) => parseSpec(s).value).filter(Boolean);
+    if (!chips.length) chips = [categoryLabel(door.category)];
+    return '<article class="door-card" tabindex="0" role="button" data-door-id="' + esc(door.id) + '" aria-label="Открыть информацию о двери ' + esc(door.name) + '">' +
+      '<div class="door-visual">' + visualHTML(door, 'card') + '<div class="badges">' + badgeHTML(door) + '</div></div>' +
+      '<div class="door-body">' +
+        '<span class="door-cat">' + categoryLabel(door.category) + '</span>' +
+        '<h3 class="door-name">' + esc(door.name) + '</h3>' +
+        '<div class="door-chips">' + chips.map((chip) => '<span>' + esc(chip) + '</span>').join('') + '</div>' +
+        '<div class="door-foot">' +
+          '<div class="door-price"><span class="price-value">' + formatPrice(door.price) + '</span><span class="price-cur">₽</span></div>' +
+          '<span class="door-more" aria-hidden="true">' + icon('arrow') + '</span>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderCatalog() {
+    const grid = document.getElementById('doorGrid');
+    const empty = document.getElementById('emptyState');
+    const counter = document.getElementById('resultsCount');
+    const searchWrap = document.getElementById('searchWrap');
+    if (searchWrap) searchWrap.classList.toggle('has-value', query.length > 0);
+    const q = normText(query);
+    const list = state.doors.filter((door) => {
+      const okFilter = filter === 'all' ? true : (filter === 'hit' ? door.badges.indexOf('hit') !== -1 : door.category === filter);
+      const okQuery = !q || normText(door.name).indexOf(q) !== -1;
+      return okFilter && okQuery;
+    });
+    if (grid) {
+      grid.innerHTML = list.map(doorCardHTML).join('');
+      grid.hidden = list.length === 0;
+    }
+    if (empty) empty.hidden = list.length !== 0;
+    if (counter) {
+      if (!list.length) counter.textContent = 'Ничего не найдено';
+      else counter.textContent = (q ? 'Найдено: ' : '') + list.length + ' ' + plural(list.length, 'модель', 'модели', 'моделей') + (q ? ' по вашему запросу' : (filter === 'all' ? ' в каталоге' : ' в подборке'));
+    }
+  }
+
+  function renderAll() {
+    renderFilters();
+    renderCatalog();
+    updateAvitoLinks();
+  }
+
+  function updateAvitoLinks() {
+    const url = cleanUrl(state.avitoUrl) || FALLBACK_AVITO;
+    document.querySelectorAll('[data-avito-link]').forEach((link) => { link.href = url; });
+  }
+
+  function resetFilters() {
+    filter = 'all';
+    query = '';
+    const input = document.getElementById('searchInput');
+    if (input) input.value = '';
+    renderFilters();
+    renderCatalog();
+  }
+
+  /* ================= Тосты, буфер обмена, модальные окна ================= */
+
+  let toastTimer = null;
+  function showToast(message, duration) {
+    const toast = document.getElementById('toast');
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add('show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => toast.classList.remove('show'), duration || 2600);
+  }
+
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (e) { /* попробуем запасной способ */ }
+    try {
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.top = '0';
+      area.style.left = '-9999px';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.focus();
+      area.select();
+      area.setSelectionRange(0, text.length);
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(area);
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  async function handleCopyButton(btn) {
+    const text = btn.getAttribute('data-copy') || '';
+    const ok = await copyText(text);
+    const label = btn.querySelector('.btn-label');
+    if (ok) {
+      showToast('Скопировано!');
+      btn.classList.add('is-done');
+      if (label) label.textContent = 'Скопировано!';
+      window.setTimeout(() => {
+        if (btn.isConnected) {
+          btn.classList.remove('is-done');
+          if (label) label.textContent = 'Скопировать название двери';
+        }
+      }, 1900);
+    } else {
+      showToast('Не удалось скопировать. Название: ' + text, 4200);
+    }
+  }
+
+  let modalStack = [];
+  let modalOpener = null;
+
+  function lockScroll(on) {
+    document.documentElement.classList.toggle('no-scroll', on);
+    document.body.classList.toggle('no-scroll', on);
+  }
+
+  function openModal(id) {
+    const modal = document.getElementById(id);
+    if (!modal || modalStack.indexOf(id) !== -1) return;
+    if (!modalStack.length && !modalOpener) {
+      modalOpener = (document.activeElement && document.activeElement.focus) ? document.activeElement : null;
+    }
+    modal.hidden = false;
+    modalStack.push(id);
+    if (modalStack.length === 1) lockScroll(true);
+    const target = modal.querySelector('[data-autofocus]') || modal.querySelector('button.icon-close') || modal.querySelector('[role="dialog"]');
+    if (target) {
+      window.requestAnimationFrame(() => {
+        if (modal.hidden) return;
+        try { target.focus({ preventScroll: true }); } catch (e) { try { target.focus(); } catch (err) { /* ignore */ } }
+      });
+    }
+  }
+
+  function closeModal(id, restore) {
+    const shouldRestore = restore !== false;
+    const index = modalStack.indexOf(id);
+    if (index === -1) return;
+    modalStack.splice(index, 1);
+    const modal = document.getElementById(id);
+    if (modal) modal.hidden = true;
+    if (id === 'doorModal') {
+      const body = document.getElementById('doorModalBody');
+      if (body) body.innerHTML = '';
+    }
+    if (id === 'adminModal') {
+      adminSession += 1;
+      pendingPhoto = null;
+      photoJob = null;
+      pendingDeleteId = null;
+      addingDoor = false;
+      const body = document.getElementById('adminModalBody');
+      if (body) body.innerHTML = '';
+    }
+    if (id === 'authModal') {
+      const error = document.getElementById('authError');
+      if (error) { error.hidden = true; error.textContent = ''; }
+      const card = document.getElementById('authCard');
+      if (card) card.classList.remove('shake');
+      const pass = document.getElementById('authPassword');
+      if (pass) pass.value = '';
+    }
+    if (!modalStack.length) {
+      lockScroll(false);
+      if (shouldRestore) {
+        const target = modalOpener;
+        modalOpener = null;
+        if (target && document.contains(target) && target.getClientRects().length) {
+          try { target.focus({ preventScroll: true }); } catch (e) { /* ignore */ }
+        }
+      }
+    }
+  }
+
+  function getFocusable(root) {
+    const selector = 'a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+    return Array.prototype.slice.call(root.querySelectorAll(selector)).filter((el) => el.getClientRects().length > 0);
+  }
+
+  function trapModalFocus(event, modal) {
+    const items = getFocusable(modal);
+    if (!items.length) { event.preventDefault(); return; }
+    const first = items[0];
+    const last = items[items.length - 1];
+    const active = document.activeElement;
+    const activeInside = items.indexOf(active) !== -1;
+    if (event.shiftKey) {
+      if (!activeInside || active === first) { event.preventDefault(); last.focus(); }
+    } else if (!activeInside || active === last) {
+      event.preventDefault(); first.focus();
+    }
+  }
+
+  function openDoorModal(id) {
+    const door = state.doors.filter((item) => item.id === id)[0];
+    if (!door) return;
+    const body = document.getElementById('doorModalBody');
+    if (!body) return;
+    const link = cleanUrl(door.avitoUrl) || cleanUrl(state.avitoUrl) || FALLBACK_AVITO;
+    const specs = door.specs.length
+      ? door.specs.map((line) => {
+          const part = parseSpec(line);
+          return '<li class="dm-spec">' + (part.label ? '<span>' + esc(part.label) + '</span>' : '') + '<strong>' + esc(part.value) + '</strong></li>';
+        }).join('')
+      : '<li class="dm-spec"><span>Категория</span><strong>' + categoryLabel(door.category) + '</strong></li>';
+    body.innerHTML =
+      '<button class="icon-close" type="button" data-close="doorModal" aria-label="Закрыть карточку двери">' + icon('close') + '</button>' +
+      '<div class="door-modal" role="dialog" aria-modal="true" aria-labelledby="doorModalTitle" tabindex="-1">' +
+        '<div class="dm-visual">' + visualHTML(door, 'modal') + '<div class="dm-badges">' + badgeHTML(door) + '</div><span class="dm-cat">' + categoryLabel(door.category) + '</span></div>' +
+        '<div class="dm-info">' +
+          '<p class="kicker dm-kicker">One Best Doors · Оренбург</p>' +
+          '<h2 class="dm-title" id="doorModalTitle">' + esc(door.name) + '</h2>' +
+          '<div class="dm-price"><span class="price-value">' + formatPrice(door.price) + '</span><span class="price-cur">₽</span></div>' +
+          '<ul class="dm-specs">' + specs + '</ul>' +
+          '<div class="dm-note">' + avMark() + '<p>Чтобы уточнить наличие нужного размера, рассчитать доставку или вызвать замерщика — напишите менеджеру в наш официальный профиль на Авито.</p></div>' +
+          '<div class="dm-actions">' +
+            '<a class="btn btn-avito btn-lg" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">' + avMark('av-mark--sm') + 'Написать менеджеру на Авито' + icon('arrowUpRight') + '</a>' +
+            '<button class="btn btn-ghost btn-lg" type="button" data-copy="' + esc(door.name) + '">' + icon('copy') + '<span class="btn-label">Скопировать название двери</span></button>' +
+          '</div>' +
+          '<p class="dm-fine">Заказ оформляется только через официальный профиль на Авито — так безопаснее для вас.</p>' +
+        '</div>' +
+      '</div>';
+    openModal('doorModal');
+  }
+
+  function bindCoreEvents() {
+    const filters = document.getElementById('filters');
+    if (filters) {
+      filters.addEventListener('click', (event) => {
+        const btn = event.target.closest ? event.target.closest('[data-filter]') : null;
+        if (!btn) return;
+        const next = btn.getAttribute('data-filter');
+        if (next === filter) return;
+        filter = next;
+        renderFilters();
+        renderCatalog();
+      });
+    }
+
+    const input = document.getElementById('searchInput');
+    if (input) {
+      input.addEventListener('input', () => {
+        query = input.value;
+        renderCatalog();
+      });
+      input.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && input.value) {
+          event.preventDefault();
+          input.value = '';
+          query = '';
+          renderCatalog();
+        }
+      });
+    }
+
+    const clear = document.getElementById('searchClear');
+    if (clear) {
+      clear.addEventListener('click', () => {
+        const field = document.getElementById('searchInput');
+        if (field) { field.value = ''; field.focus(); }
+        query = '';
+        renderCatalog();
+      });
+    }
+
+    const grid = document.getElementById('doorGrid');
+    if (grid) {
+      grid.addEventListener('click', (event) => {
+        const card = event.target.closest ? event.target.closest('.door-card') : null;
+        if (card) openDoorModal(card.getAttribute('data-door-id'));
+      });
+      grid.addEventListener('keydown', (event) => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        const card = event.target.closest ? event.target.closest('.door-card') : null;
+        if (!card) return;
+        event.preventDefault();
+        openDoorModal(card.getAttribute('data-door-id'));
+      });
+    }
+
+    const emptyReset = document.getElementById('emptyReset');
+    if (emptyReset) emptyReset.addEventListener('click', resetFilters);
+
+    document.addEventListener('click', (event) => {
+      const target = event.target && event.target.closest ? event.target : null;
+      if (!target) return;
+      const close = target.closest('[data-close]');
+      if (close) {
+        event.preventDefault();
+        closeModal(close.getAttribute('data-close'));
+        return;
+      }
+      const copy = target.closest('[data-copy]');
+      if (copy) { handleCopyButton(copy); return; }
+      const jump = target.closest('[data-jump-filter]');
+      if (jump) {
+        const next = jump.getAttribute('data-jump-filter');
+        if (['all', 'entrance', 'interior', 'hit'].indexOf(next) !== -1) {
+          filter = next;
+          query = '';
+          const field = document.getElementById('searchInput');
+          if (field) field.value = '';
+          renderFilters();
+          renderCatalog();
+        }
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (!modalStack.length) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        closeModal(modalStack[modalStack.length - 1]);
+        return;
+      }
+      if (event.key === 'Tab') {
+        const modal = document.getElementById(modalStack[modalStack.length - 1]);
+        if (modal) trapModalFocus(event, modal);
+      }
+    });
+  }
+
+  /* ================= Панель владельца ================= */
+
+  let adminUnlocked = false;
+  let adminSession = 0;
+  let pendingPhoto = null;
+  let photoJob = null;
+  let photoSeq = 0;
+  let pendingDeleteId = null;
+  let addingDoor = false;
+
+  function requestAdmin() {
+    if (adminUnlocked) { openAdminPanel(); return; }
+    const error = document.getElementById('authError');
+    if (error) { error.hidden = true; error.textContent = ''; }
+    openModal('authModal');
+  }
+
+  function openAdminPanel() {
+    pendingPhoto = null;
+    photoJob = null;
+    pendingDeleteId = null;
+    addingDoor = false;
+    renderAdminPanel();
+    openModal('adminModal');
+  }
+
+  function adminThumb(door) {
+    if (door.photo) return '<img src="' + esc(door.photo) + '" alt="">';
+    return icon(door.category === 'entrance' ? 'shield' : 'image');
+  }
+
+  function adminListHTML() {
+    if (!state.doors.length) {
+      return '<p class="admin-empty">В каталоге пока нет моделей. Добавьте первую дверь через форму — она сразу появится на сайте.</p>';
+    }
+    return state.doors.map((door) => {
+      const badgeParts = [categoryLabel(door.category), formatPrice(door.price) + ' ₽'];
+      if (door.badges.indexOf('hit') !== -1) badgeParts.push('Хит продаж');
+      if (door.badges.indexOf('stock') === -1) badgeParts.push('нет в наличии');
+      if (door.photo) badgeParts.push('своё фото');
+      const actions = pendingDeleteId === door.id
+        ? '<button class="mini-btn mini-btn--danger" type="button" data-admin-action="confirm-delete" data-id="' + esc(door.id) + '">Удалить?</button>' +
+          '<button class="mini-btn" type="button" data-admin-action="cancel-delete">Отмена</button>'
+        : '<button class="mini-btn mini-btn--quiet" type="button" data-admin-action="delete" data-id="' + esc(door.id) + '" aria-label="Удалить дверь ' + esc(door.name) + '">' + icon('trash') + '</button>';
+      return '<div class="admin-item" data-admin-id="' + esc(door.id) + '">' +
+        '<span class="admin-thumb' + (door.category === 'entrance' ? ' admin-thumb--entrance' : '') + '">' + adminThumb(door) + '</span>' +
+        '<div class="admin-item-info"><strong>' + esc(door.name) + '</strong><span>' + esc(badgeParts.join(' · ')) + '</span></div>' +
+        '<div class="admin-item-actions">' + actions + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function renderAdminList() {
+    const list = document.getElementById('adminList');
+    const count = document.getElementById('adminListCount');
+    if (list) list.innerHTML = adminListHTML();
+    if (count) count.textContent = state.doors.length + ' ' + plural(state.doors.length, 'модель', 'модели', 'моделей');
+  }
+
+  function renderAdminPanel() {
+    adminSession += 1;
+    pendingPhoto = null;
+    photoJob = null;
+    pendingDeleteId = null;
+    addingDoor = false;
+    const body = document.getElementById('adminModalBody');
+    if (!body) return;
+    const countLabel = state.doors.length + ' ' + plural(state.doors.length, 'модель', 'модели', 'моделей');
+    const stamp = state.rev > 1000000000000 ? new Date(state.rev).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'исходный каталог';
+    body.innerHTML =
+      '<div class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="adminTitle" tabindex="-1">' +
+        '<header class="admin-head">' +
+          '<div class="admin-title-wrap">' +
+            '<span class="admin-badge">Кабинет владельца · One Best Doors</span>' +
+            '<h2 id="adminTitle">Управление каталогом</h2>' +
+            '<p>Профиль Авито, карточки дверей и выгрузка сайта. Последнее изменение: ' + esc(stamp) + '</p>' +
+          '</div>' +
+          '<button class="icon-close" type="button" data-close="adminModal" aria-label="Закрыть панель управления">' + icon('close') + '</button>' +
+        '</header>' +
+        '<div class="admin-scroll">' +
+          '<div class="admin-grid">' +
+            '<div class="admin-col">' +
+
+              '<section class="admin-card" aria-labelledby="profileTitle">' +
+                '<h3 id="profileTitle">Профиль на Авито</h3>' +
+                '<p>Основная ссылка, по которой клиенты смогут написать менеджеру. Она используется во всех кнопках сайта.</p>' +
+                '<form id="profileForm" class="stack-3" novalidate>' +
+                  '<label class="field"><span>Ссылка на профиль Авито</span>' +
+                    '<input id="profileUrl" type="url" inputmode="url" autocomplete="off" spellcheck="false" value="' + esc(state.avitoUrl) + '" placeholder="https://www.avito.ru/...">' +
+                    '<span class="field-hint">Сейчас здесь указана общая ссылка на раздел дверей в Оренбурге — замените её на адрес официального профиля вашей компании.</span>' +
+                  '</label>' +
+                  '<p class="field-error" id="profileError" role="alert" hidden></p>' +
+                  '<div><button class="btn btn-soft btn-sm" type="submit">' + icon('check') + 'Сохранить ссылку</button></div>' +
+                '</form>' +
+              '</section>' +
+
+              '<section class="admin-card" aria-labelledby="addTitle">' +
+                '<h3 id="addTitle">Новая дверь</h3>' +
+                '<p>Заполните карточку и нажмите «Добавить». Фото необязательно — без него будет показана аккуратная заглушка.</p>' +
+                '<form id="addDoorForm" class="stack-4" novalidate>' +
+                  '<input class="visually-hidden" id="newPhoto" type="file" accept="image/*">' +
+                  '<label class="photo-drop" for="newPhoto">' +
+                    '<span class="photo-preview" id="photoPreview">' + icon('image') + '</span>' +
+                    '<span class="photo-drop-text"><strong>Фото двери</strong><span>Нажмите, чтобы выбрать с телефона или компьютера</span><em>JPG или PNG · сжимается автоматически</em></span>' +
+                  '</label>' +
+                  '<p class="photo-meta" id="photoMeta" hidden></p>' +
+                  '<p class="field-error" id="photoError" role="alert" hidden></p>' +
+                  '<div class="form-row">' +
+                    '<label class="field"><span>Название двери *</span><input id="newName" type="text" maxlength="80" autocomplete="off" placeholder="Например, Bergamo Oak"></label>' +
+                    '<label class="field"><span>Категория *</span><select id="newCategory"><option value="interior">Межкомнатная</option><option value="entrance">Входная</option></select></label>' +
+                  '</div>' +
+                  '<div class="form-row">' +
+                    '<label class="field"><span>Цена, ₽ *</span><input id="newPrice" type="text" inputmode="numeric" autocomplete="off" placeholder="24 900"></label>' +
+                    '<div class="field"><span class="field-label">Бейджи</span><div class="checks">' +
+                      '<label class="check"><input type="checkbox" id="newStock" checked><span>В наличии</span></label>' +
+                      '<label class="check"><input type="checkbox" id="newHit"><span>Хит продаж</span></label>' +
+                    '</div></div>' +
+                  '</div>' +
+                  '<label class="field"><span>Характеристики</span>' +
+                    '<textarea id="newSpecs" rows="4" placeholder="Материал: массив сосны&#10;Размер: 800 × 2000 мм&#10;Гарантия: 3 года"></textarea>' +
+                    '<span class="field-hint">Каждая строка — отдельная характеристика. Формат «Параметр: значение» красиво оформит её в карточке.</span>' +
+                  '</label>' +
+                  '<label class="field"><span>Ссылка на объявление на Авито</span>' +
+                    '<input id="newLink" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://www.avito.ru/...">' +
+                    '<span class="field-hint">Необязательно. Если оставить пустым, кнопка в карточке откроет ваш общий профиль.</span>' +
+                  '</label>' +
+                  '<p class="field-error" id="addError" role="alert" hidden></p>' +
+                  '<button class="btn btn-dark btn-block" type="submit" id="addDoorBtn">' + icon('plus') + 'Добавить дверь в каталог</button>' +
+                  '<p class="field-hint tiny">Дверь сразу появится в каталоге и сохранится в этом браузере. В скачанный файл она попадёт после нажатия «Сохранить обновлённый сайт».</p>' +
+                '</form>' +
+              '</section>' +
+
+            '</div>' +
+            '<div class="admin-col">' +
+
+              '<section class="admin-card" aria-labelledby="adminListTitle">' +
+                '<div class="admin-card-head"><div><h3 id="adminListTitle">Модели в каталоге</h3><p>Порядок сохраняется. Удаление — сразу после подтверждения.</p></div><span class="admin-count" id="adminListCount">' + countLabel + '</span></div>' +
+                '<div class="admin-list" id="adminList">' + adminListHTML() + '</div>' +
+              '</section>' +
+
+              '<section class="admin-card admin-help" aria-labelledby="helpTitle">' +
+                '<h3 id="helpTitle">Как обновить сайт</h3>' +
+                '<p>Сайт статический, поэтому он обновляется заменой одного файла.</p>' +
+                '<ol>' +
+                  '<li>Внесите изменения и нажмите <b>«Сохранить обновлённый сайт»</b> — скачается готовый <b>index.html</b>, в котором уже сохранены новые двери и фотографии.</li>' +
+                  '<li>Откройте репозиторий сайта на GitHub → <b>Add file</b> → <b>Upload files</b> и замените старый файл <b>index.html</b> скачанным.</li>' +
+                  '<li>Подтвердите изменения кнопкой <b>Commit changes</b>. Через 1–2 минуты сайт обновится.</li>' +
+                  '<li>Фото сжимаются автоматически до 1280 px по длинной стороне, поэтому сайт останется быстрым и на телефоне.</li>' +
+                '</ol>' +
+                '<p class="tiny" style="margin-top:12px">Пароль проверяется в браузере: панель защищает от случайных посетителей, но не заменяет защиту хостинга. Не публикуйте ссылку на неё.</p>' +
+              '</section>' +
+
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<footer class="admin-foot">' +
+          '<div class="admin-foot-copy">' +
+            '<p class="admin-foot-note">Перед выгрузкой изменения сохраняются в этот браузер. Чтобы обновить сайт в интернете, замените index.html на GitHub Pages скачанным файлом.</p>' +
+            '<p class="admin-save-status" id="adminSaveStatus" role="status" hidden></p>' +
+          '</div>' +
+          '<button class="btn btn-dark btn-download" type="button" data-admin-action="download">' + icon('download') + 'Сохранить обновлённый сайт</button>' +
+        '</footer>' +
+      '</div>';
+  }
+
+  function syncProfile(silent) {
+    const input = document.getElementById('profileUrl');
+    if (!input) return true;
+    const error = document.getElementById('profileError');
+    const value = cleanUrl(input.value);
+    if (!value) {
+      if (error && !silent) { error.textContent = 'Укажите корректную ссылку, которая начинается с https://'; error.hidden = false; }
+      if (!silent) { try { input.focus(); input.select(); } catch (e) { /* ignore */ } }
+      return false;
+    }
+    state.avitoUrl = value;
+    input.value = value;
+    if (error) error.hidden = true;
+    return true;
+  }
+
+  function updatePhotoPreview(loading) {
+    const preview = document.getElementById('photoPreview');
+    const meta = document.getElementById('photoMeta');
+    if (preview) {
+      if (loading) preview.innerHTML = '<span style="font-size:11px;line-height:1.3;font-weight:600;color:#775838">Сжимаем…</span>';
+      else if (pendingPhoto && pendingPhoto.dataUrl) preview.innerHTML = '<img src="' + esc(pendingPhoto.dataUrl) + '" alt="Предпросмотр фото">';
+      else preview.innerHTML = icon('image');
+    }
+    if (meta) {
+      if (!loading && pendingPhoto) {
+        meta.hidden = false;
+        meta.textContent = 'Фото готово: ' + pendingPhoto.width + '×' + pendingPhoto.height + ' px · ' + pendingPhoto.kb + ' КБ · сохранено как JPEG';
+      } else {
+        meta.hidden = true;
+        meta.textContent = '';
+      }
+    }
+  }
+
+  function compressImage(file) {
+    return new Promise((resolve, reject) => {
+      if (!file || (file.type && file.type.indexOf('image/') !== 0)) {
+        reject(new Error('Тип файла не поддерживается. Выберите JPG, PNG или WEBP.'));
+        return;
+      }
+      const objectUrl = URL.createObjectURL(file);
+      const image = new Image();
+      image.onload = () => {
+        try {
+          const naturalWidth = image.naturalWidth || image.width;
+          const naturalHeight = image.naturalHeight || image.height;
+          if (!naturalWidth || !naturalHeight) throw new Error('baddimensions');
+          const limit = 1280;
+          const scale = Math.min(1, limit / Math.max(naturalWidth, naturalHeight));
+          const width = Math.max(1, Math.round(naturalWidth * scale));
+          const height = Math.max(1, Math.round(naturalHeight * scale));
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          if (!ctx) throw new Error('noctx');
+          ctx.fillStyle = '#FFFFFF';
+          ctx.fillRect(0, 0, width, height);
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          ctx.drawImage(image, 0, 0, width, height);
+          let quality = 0.82;
+          let dataUrl = canvas.toDataURL('image/jpeg', quality);
+          let guard = 0;
+          while (dataUrl.length > 1500000 && quality > 0.54 && guard < 8) {
+            quality = Math.round((quality - 0.06) * 100) / 100;
+            dataUrl = canvas.toDataURL('image/jpeg', quality);
+            guard += 1;
+          }
+          if (!dataUrl || dataUrl.indexOf('data:image/jpeg') !== 0) throw new Error('encode');
+          const base64 = dataUrl.slice(dataUrl.indexOf(',') + 1);
+          const kb = Math.max(1, Math.round(base64.length * 0.75 / 1024));
+          resolve({ dataUrl: dataUrl, width: width, height: height, kb: kb, quality: quality });
+        } catch (err) {
+          reject(new Error('Не удалось обработать фото. Попробуйте выбрать другое изображение.'));
+        } finally {
+          URL.revokeObjectURL(objectUrl);
+        }
+      };
+      image.onerror = () => {
+        URL.revokeObjectURL(objectUrl);
+        reject(new Error('Не удалось прочитать фото. Попробуйте выбрать JPG или PNG.'));
+      };
+      image.src = objectUrl;
+    });
+  }
+
+  async function handlePhotoFile(file) {
+    if (!file) return;
+    const session = adminSession;
+    const seq = ++photoSeq;
+    pendingPhoto = null;
+    const error = document.getElementById('photoError');
+    if (error) { error.hidden = true; error.textContent = ''; }
+    updatePhotoPreview(true);
+    const job = (async () => {
+      try {
+        const result = await compressImage(file);
+        if (session !== adminSession || seq !== photoSeq) return;
+        pendingPhoto = result;
+        updatePhotoPreview(false);
+      } catch (err) {
+        if (session !== adminSession || seq !== photoSeq) return;
+        pendingPhoto = null;
+        updatePhotoPreview(false);
+        const box = document.getElementById('photoError');
+        if (box) { box.textContent = (err && err.message) ? err.message : 'Не удалось обработать фото.'; box.hidden = false; }
+      }
+    })();
+    photoJob = job;
+    try { await job; } finally { if (photoJob === job) photoJob = null; }
+  }
+
+  async function addDoorFromForm(form) {
+    if (!form || addingDoor) return;
+    addingDoor = true;
+    try {
+      const pending = photoJob;
+      if (pending) { try { await pending; } catch (e) { /* ошибка уже показана */ } }
+      if (!form.isConnected) return;
+      const field = (id) => form.querySelector('#' + id);
+      const errorEl = field('addError');
+      const fail = (message, target) => {
+        if (errorEl) { errorEl.textContent = message; errorEl.hidden = false; }
+        if (target) { try { target.focus(); } catch (e) { /* ignore */ } }
+      };
+      if (errorEl) { errorEl.hidden = true; errorEl.textContent = ''; }
+      const nameEl = field('newName');
+      const categoryEl = field('newCategory');
+      const priceEl = field('newPrice');
+      const specsEl = field('newSpecs');
+      const linkEl = field('newLink');
+      const stockEl = field('newStock');
+      const hitEl = field('newHit');
+      if (!nameEl || !categoryEl || !priceEl) return;
+      const name = nameEl.value.trim().replace(/\s+/g, ' ');
+      if (name.length < 2) { fail('Укажите название двери — минимум 2 символа.', nameEl); return; }
+      const digits = priceEl.value.replace(/[^\d]/g, '');
+      const price = parseInt(digits, 10);
+      if (!price || price < 100 || price > 100000000) { fail('Укажите цену цифрами, например 24900.', priceEl); return; }
+      const linkRaw = linkEl ? linkEl.value.trim() : '';
+      const link = cleanUrl(linkRaw);
+      if (linkRaw && !link) { fail('Проверьте ссылку на объявление: она должна начинаться с https:// или http://.', linkEl); return; }
+      const specs = specsEl ? specsEl.value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean).slice(0, 14) : [];
+      const badges = [];
+      if (stockEl && stockEl.checked) badges.push('stock');
+      if (hitEl && hitEl.checked) badges.push('hit');
+      syncProfile(true);
+      const door = {
+        id: 'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        name: name.slice(0, 80), category: categoryEl.value === 'entrance' ? 'entrance' : 'interior',
+        price: price, badges: badges, specs: specs, art: 'generic',
+        photo: (pendingPhoto && pendingPhoto.dataUrl) ? pendingPhoto.dataUrl : null, avitoUrl: link
+      };
+      state.doors.unshift(door);
+      commitState();
+      filter = 'all';
+      query = '';
+      const searchField = document.getElementById('searchInput');
+      if (searchField) searchField.value = '';
+      renderAll();
+      showToast('Дверь «' + door.name + '» добавлена в каталог');
+      const scroller = document.querySelector('#adminModalBody .admin-scroll');
+      const keepScroll = scroller ? scroller.scrollTop : 0;
+      renderAdminPanel();
+      const nextScroller = document.querySelector('#adminModalBody .admin-scroll');
+      if (nextScroller) nextScroller.scrollTop = keepScroll;
+    } finally {
+      addingDoor = false;
+    }
+  }
+
+  function deleteDoor(id) {
+    if (!id) return;
+    syncProfile(true);
+    const before = state.doors.length;
+    state.doors = state.doors.filter((door) => door.id !== id);
+    if (state.doors.length === before) { renderAdminList(); return; }
+    pendingDeleteId = null;
+    commitState();
+    renderAll();
+    renderAdminList();
+    const status = document.getElementById('adminSaveStatus');
+    if (status) { status.hidden = true; status.textContent = ''; }
+    showToast('Дверь удалена из каталога');
+  }
+
+  function safeJSON(value) {
+    return JSON.stringify(value).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+  }
+
+  function serializeSite() {
+    const clone = document.documentElement.cloneNode(true);
+    clone.classList.remove('no-scroll');
+    const cloneBody = clone.querySelector('body');
+    if (cloneBody) cloneBody.classList.remove('no-scroll');
+    clone.querySelectorAll('[data-dynamic]').forEach((el) => { el.innerHTML = ''; });
+    clone.querySelectorAll('.modal').forEach((modal) => { modal.hidden = true; modal.setAttribute('hidden', ''); });
+    const toast = clone.querySelector('#toast');
+    if (toast) { toast.className = 'toast'; toast.textContent = ''; }
+    const authError = clone.querySelector('#authError');
+    if (authError) { authError.hidden = true; authError.setAttribute('hidden', ''); authError.textContent = ''; }
+    const authCard = clone.querySelector('#authCard');
+    if (authCard) authCard.classList.remove('shake');
+    clone.querySelectorAll('input').forEach((input) => {
+      input.removeAttribute('value');
+      if (input.type === 'checkbox' || input.type === 'radio') input.removeAttribute('checked');
+    });
+    clone.querySelectorAll('textarea').forEach((area) => { area.textContent = ''; });
+    const empty = clone.querySelector('#emptyState');
+    if (empty) { empty.hidden = true; empty.setAttribute('hidden', ''); }
+    const grid = clone.querySelector('#doorGrid');
+    if (grid) { grid.hidden = false; grid.removeAttribute('hidden'); }
+    const dataNode = clone.querySelector('#site-data');
+    if (dataNode) dataNode.textContent = '\n' + safeJSON(state) + '\n';
+    return '<!DOCTYPE html>\n' + clone.outerHTML + '\n';
+  }
+
+  function downloadSiteFile() {
+    if (!syncProfile(false)) return;
+    commitState();
+    let html = '';
+    try {
+      html = serializeSite();
+    } catch (e) {
+      showToast('Не удалось собрать файл. Попробуйте ещё раз.', 4200);
+      return;
+    }
+    try {
+      const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'index.html';
+      link.style.display = 'none';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 6000);
+    } catch (e) {
+      showToast('Браузер не смог скачать файл. Попробуйте ещё раз.', 4200);
+      return;
+    }
+    const status = document.getElementById('adminSaveStatus');
+    if (status) {
+      status.hidden = false;
+      status.textContent = 'Готово! Файл index.html скачан. Замените им файл на GitHub Pages — через пару минут сайт обновится.';
+    }
+    showToast('Файл index.html скачан');
+  }
+
+  function bindAdminEvents() {
+    const trigger = document.getElementById('adminTrigger');
+    if (trigger) trigger.addEventListener('click', requestAdmin);
+
+    const authForm = document.getElementById('authForm');
+    const authPass = document.getElementById('authPassword');
+    if (authForm) {
+      authForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const error = document.getElementById('authError');
+        const card = document.getElementById('authCard');
+        const value = authPass ? authPass.value.trim() : '';
+        if (value === ADMIN_PASSWORD) {
+          if (error) { error.hidden = true; error.textContent = ''; }
+          adminUnlocked = true;
+          if (authPass) authPass.value = '';
+          closeModal('authModal', false);
+          openAdminPanel();
+          return;
+        }
+        if (error) {
+          error.textContent = value ? 'Неверный пароль. Попробуйте ещё раз.' : 'Введите пароль.';
+          error.hidden = false;
+        }
+        if (card) { card.classList.remove('shake'); void card.offsetWidth; card.classList.add('shake'); }
+        if (authPass) { try { authPass.focus(); authPass.select(); } catch (e) { /* ignore */ } }
+      });
+    }
+    if (authPass) {
+      authPass.addEventListener('input', () => {
+        const error = document.getElementById('authError');
+        if (error && !error.hidden) { error.hidden = true; error.textContent = ''; }
+        const card = document.getElementById('authCard');
+        if (card) card.classList.remove('shake');
+      });
+    }
+
+    const body = document.getElementById('adminModalBody');
+    if (!body) return;
+
+    body.addEventListener('submit', (event) => {
+      const form = event.target && event.target.closest ? event.target.closest('form') : null;
+      if (!form || !body.contains(form)) return;
+      if (form.id === 'profileForm') {
+        event.preventDefault();
+        if (!syncProfile(false)) return;
+        commitState();
+        updateAvitoLinks();
+        showToast('Ссылка на профиль сохранена');
+        return;
+      }
+      if (form.id === 'addDoorForm') {
+        event.preventDefault();
+        addDoorFromForm(form);
+      }
+    });
+
+    body.addEventListener('click', (event) => {
+      const target = event.target && event.target.closest ? event.target.closest('[data-admin-action]') : null;
+      if (!target) return;
+      const action = target.getAttribute('data-admin-action');
+      if (action === 'download') { downloadSiteFile(); return; }
+      if (action === 'delete') {
+        pendingDeleteId = target.getAttribute('data-id');
+        renderAdminList();
+        const status = document.getElementById('adminSaveStatus');
+        if (status) { status.hidden = true; status.textContent = ''; }
+        return;
+      }
+      if (action === 'cancel-delete') { pendingDeleteId = null; renderAdminList(); return; }
+      if (action === 'confirm-delete') { deleteDoor(target.getAttribute('data-id')); }
+    });
+
+    body.addEventListener('change', (event) => {
+      const target = event.target;
+      if (target && target.id === 'newPhoto') {
+        const file = (target.files && target.files[0]) ? target.files[0] : null;
+        try { target.value = ''; } catch (e) { /* ignore */ }
+        if (file) handlePhotoFile(file);
+      }
+    });
+  }
+
+  function init() {
+    loadState();
+    renderHero();
+    renderFilters();
+    renderCatalog();
+    updateAvitoLinks();
+    bindCoreEvents();
+    bindAdminEvents();
+    const year = document.getElementById('footerYear');
+    if (year) year.textContent = String(new Date().getFullYear());
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
